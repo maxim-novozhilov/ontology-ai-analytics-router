@@ -32,7 +32,7 @@ def build_mistral_tools(schema: dict) -> list:
         if not isinstance(entry, dict) or "type" not in entry:
             continue
             
-        base_desc = entry.get("description", f"Выполнить {entry['type']} в источнике {entry.get('source')}")
+        base_desc = entry.get("description", f"Run {entry['type']} in source {entry.get('source')}")
         properties = {}
         required_fields = []
         schema_params = entry.get("parameters", {})
@@ -48,8 +48,8 @@ def build_mistral_tools(schema: dict) -> list:
             val_field = "match_value" if entry["type"] == "lookup" else "value"
             
             properties = {
-                key_field: {"type": "string", "description": "имя поля-ключа"},
-                val_field: {"type": "string", "description": "искомое значение"}
+                key_field: {"type": "string", "description": "name of key field"},
+                val_field: {"type": "string", "description": "value to search for"}
             }
             required_fields = [key_field, val_field]
         else:
@@ -82,7 +82,7 @@ def build_mistral_tools(schema: dict) -> list:
                         if "enum" in p:
                             field_schema["enum"] = p["enum"]
                             if "enum_descriptions" in p:
-                                mapping = "\nЗначения флагов:\n" + "\n".join(
+                                mapping = "\nFlag values:\n" + "\n".join(
                                     [f"- {k}: {v}" for k, v in p["enum_descriptions"].items()]
                                 )
                                 field_schema["description"] += mapping
@@ -115,27 +115,27 @@ def build_mistral_tools(schema: dict) -> list:
         "function": {
             "name": "write_new_tool",
             "description": (
-                "Использовать, ТОЛЬКО если ни один существующий инструмент не может ответить "
-                "на вопрос. Пишет новую Python-функцию для разового исполнения."
+                "Use ONLY if no existing tool can answer the question."
+                "Writes a new Python function for one-time execution."
             ),
             "parameters": {
                 "type": "object",
                 "properties": {
-                    "tool_name": {"type": "string", "description": "snake_case имя нового инструмента"},
-                    "description": {"type": "string", "description": "что делает инструмент"},
+                    "tool_name": {"type": "string", "description": "snake_case name of the new tool"},
+                    "description": {"type": "string", "description": "what the tool does"},
                     "python_code": {
                         "type": "string",
                         "description": (
-                            "Полный код функции def run(data, **params): ... "
-                            "data — это распарсенный synthetic_telemetry.json (dict). "
-                            "РЕАЛЬНАЯ СТРУКТУРА data (это НЕ имена сущностей графа!): "
-                            "data['telemetry'] — список вышек; data['audit'] — вложенные агрегаты "
+                            "Full code of the function def run(data, **params): ... "
+                            "data is the parsed real_telemetry.json (dict). "
+                            "ACTUAL STRUCTURE of data (these are NOT graph entity names!): "
+                            "data['telemetry'] — list of towers; data['audit'] — nested aggregates "
                             "(master_data_issues, dynamic_data_issues, register_data_issues, regional_report, "
                             "historical_analytics, summary_report). "
-                            "НИКОГДА не используй data['Site'] или другие имена сущностей графа как ключи в data. "
-                            "КРИТИЧЕСКОЕ ПРАВИЛО 1: Возвращай ТОЛЬКО агрегированные данные. "
-                            "КРИТИЧЕСКОЕ ПРАВИЛО 2: НИКОГДА не читай файлы с диска (никаких open() и file_path). "
-                            "Твой код должен быть независимым и актуальным, работай СТРОГО с переданным словарем data."
+                            "NEVER use data['Site'] or other graph entity names as keys in data. "
+                            "CRITICAL RULE 1: Return ONLY aggregated data. "
+                            "CRITICAL RULE 2: NEVER read files from disk (no open() or file_path). "
+                            "Your code must be self-contained and up-to-date; work STRICTLY with the passed data dictionary."
                         ),
                     },
                 },
@@ -150,7 +150,6 @@ def build_mistral_tools(schema: dict) -> list:
 def handle_write_new_tool(schema: dict, question: str, tool_name: str, description: str, python_code: str) -> dict:
     """Self-extension via quarantine (safe execution of generated code in memory)."""
 
-    # === EXPORT GARBAGE COLLECTION BLOCK ===
     exports_dir = BASE_DIR / "exports"
     if exports_dir.exists():
         current_time = time.time()
@@ -160,10 +159,9 @@ def handle_write_new_tool(schema: dict, question: str, tool_name: str, descripti
             if current_time - file_path.stat().st_mtime < 60:
                 try:
                     file_path.unlink()
-                    print(f"  [debug] Очистка: удалён файл {file_path.name}")
+                    print(f"  [debug] Cleanup: deleted file {file_path.name}")
                 except OSError:
                     pass
-    # =======================================
 
     TOOLS_DIR.mkdir(exist_ok=True)
     module_path = TOOLS_DIR / f"{tool_name}.py"
@@ -218,12 +216,12 @@ def ask(question: str) -> str:
         entities_summary[ent_name] = props
 
     system = (
-        "Ты — семантический маршрутизатор логистической системы. "
-        "Твоя задача — подбирать инструменты из реестра для ответа на вопросы.\n\n"
-        "ЖЕСТКИЕ ПРАВИЛА:\n"
-        "1. ВСЕГДА в первую очередь ищи готовый инструмент в реестре (lookup, filter, count).\n"
-        "2. Инструмент 'write_new_tool' разрешено вызывать ТОЛЬКО если задача требует сложной агрегации.\n"
-        "3. Не выдумывай цифры и структуру данных. Опирайся строго на схему графа:\n"
+        "You are a semantic router for a logistics system. "
+        "Your task is to select tools from the registry to answer questions.\n\n"
+        "STRICT RULES:\n"
+        "1. ALWAYS look for an existing tool in the registry first (lookup, filter, count).\n"
+        "2. You may call the 'write_new_tool' tool ONLY if the task requires complex aggregation.\n"
+        "3. Do not fabricate numbers or data structures. Rely strictly on the graph schema:\n"
         f"{json.dumps(entities_summary, ensure_ascii=False)}"
     )
     
@@ -247,12 +245,12 @@ def ask(question: str) -> str:
             except Exception as exc:
                 if "429" in str(exc) or "rate_limited" in str(exc):
                     wait = 20 * (attempt + 1)
-                    print(f"  [debug] API limit. Ожидание {wait} сек...")
+                    print(f"  [debug] API limit. Waiting {wait} sec...")
                     time.sleep(wait)
                 else:
                     raise
         else:
-            return "ОШИБКА: Превышен лимит попыток дозвониться до API."
+            return "ERROR: Maximum retry attempts to reach the API exceeded."
 
         message = response.choices[0].message
 
@@ -264,7 +262,7 @@ def ask(question: str) -> str:
 
         for call in message.tool_calls:
             args = json.loads(call.function.arguments)
-            print(f"  [debug] Вызван инструмент: {call.function.name}, параметры: {args}")
+            print(f"  [debug] Called tool: {call.function.name}, parameters: {args}")
             
             try:
                 if call.function.name == "write_new_tool":
@@ -273,10 +271,10 @@ def ask(question: str) -> str:
                     result = execute_registry_entry(schema, data, call.function.name, args)
                 
                 content = json.dumps(result, ensure_ascii=False, default=str)
-                print(f"  [debug] Результат: {content[:200]}...")
+                print(f"  [debug] Result: {content[:200]}...")
                 
             except Exception as exc: 
-                content = f"ОШИБКА: {exc}"
+                content = f"ERROR: {exc}"
                 print(f"  [debug] {content}")
 
             messages.append({
@@ -286,7 +284,7 @@ def ask(question: str) -> str:
                 "content": content,
             })
 
-    return "ОШИБКА: Превышен лимит циклов рефлексии."
+    return "ОШИБКА: Maximum reflection cycles exceeded."
 
 
 if __name__ == "__main__":
@@ -296,8 +294,8 @@ if __name__ == "__main__":
     
     while True:
         try:
-            q = input("\nПользователь: ").strip()
-            if q.lower() in ("exit", "quit", "выход"):
+            q = input("\nUser: ").strip()
+            if q.lower() in ("exit", "quit"):
                 break
             if not q:
                 continue
@@ -306,10 +304,10 @@ if __name__ == "__main__":
             answer = ask(q)
             elapsed = time.time() - start_time
             
-            print(f"\nМета-Агент: {answer}")
-            print(f"[Время отклика: {elapsed:.2f} сек]")
+            print(f"\nMeta-Agent: {answer}")
+            print(f"[Response time: {elapsed:.2f} сек]")
             print("-" * 60)
             
         except KeyboardInterrupt:
-            print("\nЗавершение работы...")
+            print("\nShutting down...")
             break
