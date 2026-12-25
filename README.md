@@ -24,7 +24,7 @@ This is a quarantine workflow, not a security sandbox. Generated code is execute
 
 ## Validation
 
-[validation.md](validation.md) is the validation artifact for the prototype. It contains ten English versions of business questions from the initial Russian list, their selected registry tools, parameters, and results produced from the synthetic snapshot.
+[validation.md](validation.md) is the validation artifact for the prototype. It contains ten business questions, their selected registry tools, parameters, and results produced from the synthetic snapshot.
 
 The report uses the deterministic registry/interpreter path. Running the Mistral conversation loop additionally requires an API key; the generated-tool path is implemented, but this repository does not claim sandbox isolation or API-backed execution for every example.
 
