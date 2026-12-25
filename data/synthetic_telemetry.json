@@ -3,18 +3,348 @@
     {
       "site_id": "SITE-0001",
       "data_flags": [
-        "missing_reading"
+        "missing_reading",
+        "missing_capacity",
+        "cph_exceeds_rated"
       ],
       "region": "North Province",
-      "lat": -4.702028,
-      "lon": 14.372759,
-      "total_capacity_liters": 500.0,
+      "lat": -0.780782,
+      "lon": 10.595944,
+      "total_capacity_liters": 0.0,
       "historical_cph": 4.84,
       "rated_cph_max": 4.46,
       "gensets_count": 1,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-11-27 00:00:00",
+      "fuel_level_after_refuel": null,
+      "current_fuel_estimate": null,
+      "actual_cph_last_run": null,
+      "dynamic_cph_trend": null,
+      "tte_hours": null,
+      "tte_deadline_sec": null,
+      "solver_priority": null,
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": null,
+        "fill_volume_l": null
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 0.0,
+          "fuel_before": null,
+          "fuel_after": null
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0002",
+      "data_flags": [],
+      "region": "West Highlands",
+      "lat": -0.773856,
+      "lon": 15.557427,
+      "total_capacity_liters": 500.0,
+      "historical_cph": 4.03,
+      "rated_cph_max": 4.67,
+      "gensets_count": 1,
+      "g1_kva": 30.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-31 00:00:00",
+      "fuel_level_after_refuel": 209.8,
+      "current_fuel_estimate": 90.8,
+      "actual_cph_last_run": 4.57,
+      "dynamic_cph_trend": 4.96,
+      "tte_hours": 18.3,
+      "tte_deadline_sec": 65880,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1145.0,
+        "fill_volume_l": 409.2
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 500.0,
+          "fuel_before": 62.9,
+          "fuel_after": 209.8
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0003",
+      "data_flags": [
+        "missing_capacity",
+        "cph_exceeds_rated"
+      ],
+      "region": "South Basin",
+      "lat": 1.286398,
+      "lon": 27.709035,
+      "total_capacity_liters": 0.0,
+      "historical_cph": 3.12,
+      "rated_cph_max": 3.03,
+      "gensets_count": 1,
       "g1_kva": 50.0,
       "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-07 00:00:00",
+      "fuel_level_after_refuel": 21.7,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 2.21,
+      "dynamic_cph_trend": 2.36,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": null,
+        "fill_volume_l": null
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 0.0,
+          "fuel_before": 6.5,
+          "fuel_after": 21.7
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0004",
+      "data_flags": [],
+      "region": "North Province",
+      "lat": -1.29819,
+      "lon": 14.190141,
+      "total_capacity_liters": 500.0,
+      "historical_cph": 4.48,
+      "rated_cph_max": 5.32,
+      "gensets_count": 1,
+      "g1_kva": 50.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-02 00:00:00",
+      "fuel_level_after_refuel": 427.7,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 5.58,
+      "dynamic_cph_trend": 5.13,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1199.0,
+        "fill_volume_l": 500.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 500.0,
+          "fuel_before": 128.3,
+          "fuel_after": 427.7
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0005",
+      "data_flags": [
+        "cph_exceeds_rated"
+      ],
+      "region": "North Province",
+      "lat": 2.759999,
+      "lon": 14.580961,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 3.9,
+      "rated_cph_max": 3.6,
+      "gensets_count": 1,
+      "g1_kva": 30.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-17 00:00:00",
+      "fuel_level_after_refuel": 269.9,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 4.51,
+      "dynamic_cph_trend": 4.6,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1499.0,
+        "fill_volume_l": 1000.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1000.0,
+          "fuel_before": 81.0,
+          "fuel_after": 269.9
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0006",
+      "data_flags": [],
+      "region": "North Province",
+      "lat": 2.44989,
+      "lon": 20.779546,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 5.61,
+      "rated_cph_max": 6.08,
+      "gensets_count": 2,
+      "g1_kva": 50.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-02 00:00:00",
+      "fuel_level_after_refuel": 212.6,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 4.4,
+      "dynamic_cph_trend": 4.49,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1499.0,
+        "fill_volume_l": 1000.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1000.0,
+          "fuel_before": 63.8,
+          "fuel_after": 212.6
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0007",
+      "data_flags": [
+        "missing_reading",
+        "missing_capacity",
+        "cph_exceeds_rated"
+      ],
+      "region": "East Province",
+      "lat": -0.7784,
+      "lon": 11.270554,
+      "total_capacity_liters": 0.0,
+      "historical_cph": 3.79,
+      "rated_cph_max": 3.2,
+      "gensets_count": 2,
+      "g1_kva": 50.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-21 00:00:00",
+      "fuel_level_after_refuel": null,
+      "current_fuel_estimate": null,
+      "actual_cph_last_run": null,
+      "dynamic_cph_trend": null,
+      "tte_hours": null,
+      "tte_deadline_sec": null,
+      "solver_priority": null,
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": null,
+        "fill_volume_l": null
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 0.0,
+          "fuel_before": null,
+          "fuel_after": null
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0008",
+      "data_flags": [
+        "missing_reading"
+      ],
+      "region": "South Basin",
+      "lat": 2.685987,
+      "lon": 16.803509,
+      "total_capacity_liters": 1500.0,
+      "historical_cph": 5.87,
+      "rated_cph_max": 7.22,
+      "gensets_count": 1,
+      "g1_kva": 30.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-11-27 00:00:00",
+      "fuel_level_after_refuel": null,
+      "current_fuel_estimate": null,
+      "actual_cph_last_run": null,
+      "dynamic_cph_trend": null,
+      "tte_hours": null,
+      "tte_deadline_sec": null,
+      "solver_priority": null,
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": null,
+        "fill_volume_l": null
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1500.0,
+          "fuel_before": null,
+          "fuel_after": null
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0009",
+      "data_flags": [],
+      "region": "East Province",
+      "lat": 1.389495,
+      "lon": 22.179404,
+      "total_capacity_liters": 2000.0,
+      "historical_cph": 1.51,
+      "rated_cph_max": 1.75,
+      "gensets_count": 1,
+      "g1_kva": 30.0,
+      "g2_kva": 0.0,
       "last_refuel_timestamp": "2025-12-25 00:00:00",
+      "fuel_level_after_refuel": 1943.8,
+      "current_fuel_estimate": 1611.2,
+      "actual_cph_last_run": 2.08,
+      "dynamic_cph_trend": 1.98,
+      "tte_hours": 813.7,
+      "tte_deadline_sec": 2929320,
+      "solver_priority": "nominal",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1133.0,
+        "fill_volume_l": 388.8
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 2000.0,
+          "fuel_before": 583.1,
+          "fuel_after": 1943.8
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0010",
+      "data_flags": [
+        "missing_reading"
+      ],
+      "region": "West Highlands",
+      "lat": -2.591284,
+      "lon": 21.347139,
+      "total_capacity_liters": 500.0,
+      "historical_cph": 4.2,
+      "rated_cph_max": 4.39,
+      "gensets_count": 1,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-12 00:00:00",
       "fuel_level_after_refuel": null,
       "current_fuel_estimate": null,
       "actual_cph_last_run": null,
@@ -38,195 +368,20 @@
       ]
     },
     {
-      "site_id": "SITE-0002",
-      "data_flags": [],
-      "region": "East Province",
-      "lat": -4.072542,
-      "lon": 11.934328,
-      "total_capacity_liters": 2000.0,
-      "historical_cph": 2.49,
-      "rated_cph_max": 2.73,
-      "gensets_count": 1,
-      "g1_kva": 50.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-21 00:00:00",
-      "fuel_level_after_refuel": 13.0,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 2.82,
-      "dynamic_cph_trend": 2.96,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 2098.0,
-        "fill_volume_l": 2000.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 2000.0,
-          "fuel_before": 3.9,
-          "fuel_after": 13.0
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0003",
-      "data_flags": [],
-      "region": "North Province",
-      "lat": 2.730683,
-      "lon": 29.70443,
-      "total_capacity_liters": 2000.0,
-      "historical_cph": 3.91,
-      "rated_cph_max": 5.03,
-      "gensets_count": 1,
-      "g1_kva": 20.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-11-22 00:00:00",
-      "fuel_level_after_refuel": 1104.1,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 5.04,
-      "dynamic_cph_trend": 5.16,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 2098.0,
-        "fill_volume_l": 2000.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 2000.0,
-          "fuel_before": 331.2,
-          "fuel_after": 1104.1
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0004",
-      "data_flags": [],
-      "region": "South Basin",
-      "lat": 4.895234,
-      "lon": 22.799995,
-      "total_capacity_liters": 1500.0,
-      "historical_cph": 2.23,
-      "rated_cph_max": 2.18,
-      "gensets_count": 1,
-      "g1_kva": 50.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-27 00:00:00",
-      "fuel_level_after_refuel": 1052.7,
-      "current_fuel_estimate": 751.5,
-      "actual_cph_last_run": 2.42,
-      "dynamic_cph_trend": 2.51,
-      "tte_hours": 299.4,
-      "tte_deadline_sec": 1077840,
-      "solver_priority": "nominal",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1348.0,
-        "fill_volume_l": 748.5
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1500.0,
-          "fuel_before": 315.8,
-          "fuel_after": 1052.7
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0005",
-      "data_flags": [],
-      "region": "North Province",
-      "lat": -0.411481,
-      "lon": 15.297603,
-      "total_capacity_liters": 1000.0,
-      "historical_cph": 5.2,
-      "rated_cph_max": 6.25,
-      "gensets_count": 1,
-      "g1_kva": 50.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-11-25 00:00:00",
-      "fuel_level_after_refuel": 66.2,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 6.91,
-      "dynamic_cph_trend": 6.83,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1499.0,
-        "fill_volume_l": 1000.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1000.0,
-          "fuel_before": 19.9,
-          "fuel_after": 66.2
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0006",
-      "data_flags": [],
-      "region": "Central District",
-      "lat": 1.804812,
-      "lon": 21.928181,
-      "total_capacity_liters": 2000.0,
-      "historical_cph": 5.54,
-      "rated_cph_max": 5.54,
-      "gensets_count": 2,
-      "g1_kva": 30.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-11-29 00:00:00",
-      "fuel_level_after_refuel": 1995.1,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 5.9,
-      "dynamic_cph_trend": 5.79,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 2098.0,
-        "fill_volume_l": 2000.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 2000.0,
-          "fuel_before": 598.5,
-          "fuel_after": 1995.1
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0007",
+      "site_id": "SITE-0011",
       "data_flags": [
         "missing_reading"
       ],
       "region": "South Basin",
-      "lat": -3.884478,
-      "lon": 18.695305,
-      "total_capacity_liters": 1500.0,
-      "historical_cph": 5.87,
-      "rated_cph_max": 7.22,
-      "gensets_count": 2,
-      "g1_kva": 20.0,
+      "lat": 0.276738,
+      "lon": 22.131878,
+      "total_capacity_liters": 500.0,
+      "historical_cph": 5.9,
+      "rated_cph_max": 6.29,
+      "gensets_count": 1,
+      "g1_kva": 50.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-24 00:00:00",
+      "last_refuel_timestamp": "2025-11-26 00:00:00",
       "fuel_level_after_refuel": null,
       "current_fuel_estimate": null,
       "actual_cph_last_run": null,
@@ -243,107 +398,37 @@
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 1500.0,
+          "capacity_liters": 500.0,
           "fuel_before": null,
           "fuel_after": null
         }
       ]
     },
     {
-      "site_id": "SITE-0008",
-      "data_flags": [],
-      "region": "Central District",
-      "lat": 0.303537,
-      "lon": 10.011438,
-      "total_capacity_liters": 1000.0,
-      "historical_cph": 3.78,
-      "rated_cph_max": 3.23,
-      "gensets_count": 1,
-      "g1_kva": 30.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-11-29 00:00:00",
-      "fuel_level_after_refuel": 841.7,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 3.85,
-      "dynamic_cph_trend": 4.26,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1499.0,
-        "fill_volume_l": 1000.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1000.0,
-          "fuel_before": 252.5,
-          "fuel_after": 841.7
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0009",
-      "data_flags": [],
-      "region": "Central District",
-      "lat": 4.468487,
-      "lon": 13.302539,
-      "total_capacity_liters": 1500.0,
-      "historical_cph": 2.58,
-      "rated_cph_max": 2.37,
-      "gensets_count": 2,
-      "g1_kva": 20.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-11-30 00:00:00",
-      "fuel_level_after_refuel": 118.1,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 3.56,
-      "dynamic_cph_trend": 3.28,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1798.0,
-        "fill_volume_l": 1500.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1500.0,
-          "fuel_before": 35.4,
-          "fuel_after": 118.1
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0010",
+      "site_id": "SITE-0012",
       "data_flags": [],
       "region": "East Province",
-      "lat": -2.797826,
-      "lon": 11.419862,
+      "lat": -2.698853,
+      "lon": 14.404348,
       "total_capacity_liters": 1500.0,
       "historical_cph": 3.3,
       "rated_cph_max": 3.75,
       "gensets_count": 1,
-      "g1_kva": 20.0,
+      "g1_kva": 50.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-03 00:00:00",
+      "last_refuel_timestamp": "2025-12-27 00:00:00",
       "fuel_level_after_refuel": 1349.4,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 2.37,
-      "dynamic_cph_trend": 2.59,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
+      "current_fuel_estimate": 978.6,
+      "actual_cph_last_run": 3.17,
+      "dynamic_cph_trend": 3.09,
+      "tte_hours": 316.7,
+      "tte_deadline_sec": 1140120,
+      "solver_priority": "nominal",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1798.0,
-        "fill_volume_l": 1500.0
+        "estimated_max_service_time_sec": 1212.0,
+        "fill_volume_l": 521.4
       },
       "gensets_detail": [
         {
@@ -355,55 +440,20 @@
       ]
     },
     {
-      "site_id": "SITE-0011",
-      "data_flags": [],
-      "region": "North Province",
-      "lat": -0.9294,
-      "lon": 11.886516,
-      "total_capacity_liters": 1500.0,
-      "historical_cph": 1.82,
-      "rated_cph_max": 1.67,
-      "gensets_count": 2,
-      "g1_kva": 30.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-23 00:00:00",
-      "fuel_level_after_refuel": 321.4,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 2.17,
-      "dynamic_cph_trend": 2.2,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1798.0,
-        "fill_volume_l": 1500.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1500.0,
-          "fuel_before": 96.4,
-          "fuel_after": 321.4
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0012",
+      "site_id": "SITE-0013",
       "data_flags": [
         "missing_reading"
       ],
-      "region": "South Basin",
-      "lat": 0.362858,
-      "lon": 12.803646,
+      "region": "East Province",
+      "lat": -3.676882,
+      "lon": 28.710285,
       "total_capacity_liters": 500.0,
-      "historical_cph": 4.53,
-      "rated_cph_max": 5.85,
-      "gensets_count": 1,
-      "g1_kva": 30.0,
+      "historical_cph": 5.57,
+      "rated_cph_max": 6.85,
+      "gensets_count": 2,
+      "g1_kva": 20.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-06 00:00:00",
+      "last_refuel_timestamp": "2025-11-30 00:00:00",
       "fuel_level_after_refuel": null,
       "current_fuel_estimate": null,
       "actual_cph_last_run": null,
@@ -427,415 +477,59 @@
       ]
     },
     {
-      "site_id": "SITE-0013",
-      "data_flags": [],
-      "region": "South Basin",
-      "lat": 3.486957,
-      "lon": 13.326222,
-      "total_capacity_liters": 1000.0,
-      "historical_cph": 5.44,
-      "rated_cph_max": 4.56,
-      "gensets_count": 2,
-      "g1_kva": 30.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-25 00:00:00",
-      "fuel_level_after_refuel": 856.0,
-      "current_fuel_estimate": 184.0,
-      "actual_cph_last_run": 3.77,
-      "dynamic_cph_trend": 4.0,
-      "tte_hours": 46.0,
-      "tte_deadline_sec": 165600,
-      "solver_priority": "planned",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1389.0,
-        "fill_volume_l": 816.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1000.0,
-          "fuel_before": 256.8,
-          "fuel_after": 856.0
-        }
-      ]
-    },
-    {
       "site_id": "SITE-0014",
-      "data_flags": [],
+      "data_flags": [
+        "cph_exceeds_rated"
+      ],
       "region": "South Basin",
-      "lat": -0.133286,
-      "lon": 13.797957,
-      "total_capacity_liters": 500.0,
-      "historical_cph": 2.24,
-      "rated_cph_max": 1.79,
+      "lat": 3.005925,
+      "lon": 12.185381,
+      "total_capacity_liters": 2000.0,
+      "historical_cph": 2.36,
+      "rated_cph_max": 2.0,
       "gensets_count": 1,
       "g1_kva": 20.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-02 00:00:00",
-      "fuel_level_after_refuel": 463.3,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 2.05,
-      "dynamic_cph_trend": 2.02,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
+      "last_refuel_timestamp": "2025-12-25 00:00:00",
+      "fuel_level_after_refuel": 847.2,
+      "current_fuel_estimate": 553.2,
+      "actual_cph_last_run": 1.76,
+      "dynamic_cph_trend": 1.75,
+      "tte_hours": 316.1,
+      "tte_deadline_sec": 1137960,
+      "solver_priority": "nominal",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1199.0,
-        "fill_volume_l": 500.0
+        "estimated_max_service_time_sec": 1766.0,
+        "fill_volume_l": 1446.8
       },
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 500.0,
-          "fuel_before": 139.0,
-          "fuel_after": 463.3
+          "capacity_liters": 2000.0,
+          "fuel_before": 254.2,
+          "fuel_after": 847.2
         }
       ]
     },
     {
       "site_id": "SITE-0015",
       "data_flags": [],
-      "region": "West Highlands",
-      "lat": 1.752126,
-      "lon": 14.704078,
-      "total_capacity_liters": 500.0,
-      "historical_cph": 4.87,
-      "rated_cph_max": 4.04,
-      "gensets_count": 1,
-      "g1_kva": 50.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-11-28 00:00:00",
-      "fuel_level_after_refuel": 251.4,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 3.75,
-      "dynamic_cph_trend": 3.95,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1199.0,
-        "fill_volume_l": 500.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 500.0,
-          "fuel_before": 75.4,
-          "fuel_after": 251.4
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0016",
-      "data_flags": [],
-      "region": "West Highlands",
-      "lat": -2.000029,
-      "lon": 16.323544,
-      "total_capacity_liters": 500.0,
-      "historical_cph": 4.29,
-      "rated_cph_max": 4.33,
+      "region": "East Province",
+      "lat": 3.360276,
+      "lon": 29.379925,
+      "total_capacity_liters": 2000.0,
+      "historical_cph": 2.33,
+      "rated_cph_max": 2.4,
       "gensets_count": 1,
       "g1_kva": 20.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-15 00:00:00",
-      "fuel_level_after_refuel": 261.4,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 3.59,
-      "dynamic_cph_trend": 3.62,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1199.0,
-        "fill_volume_l": 500.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 500.0,
-          "fuel_before": 78.4,
-          "fuel_after": 261.4
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0017",
-      "data_flags": [],
-      "region": "West Highlands",
-      "lat": 1.116778,
-      "lon": 29.744661,
-      "total_capacity_liters": 500.0,
-      "historical_cph": 1.83,
-      "rated_cph_max": 1.66,
-      "gensets_count": 1,
-      "g1_kva": 50.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-27 00:00:00",
-      "fuel_level_after_refuel": 466.6,
-      "current_fuel_estimate": 177.4,
-      "actual_cph_last_run": 2.56,
-      "dynamic_cph_trend": 2.41,
-      "tte_hours": 73.6,
-      "tte_deadline_sec": 264960,
-      "solver_priority": "nominal",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1093.0,
-        "fill_volume_l": 322.6
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 500.0,
-          "fuel_before": 140.0,
-          "fuel_after": 466.6
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0018",
-      "data_flags": [
-        "missing_reading"
-      ],
-      "region": "Central District",
-      "lat": -1.571197,
-      "lon": 23.749943,
-      "total_capacity_liters": 500.0,
-      "historical_cph": 5.73,
-      "rated_cph_max": 4.97,
-      "gensets_count": 1,
-      "g1_kva": 50.0,
-      "g2_kva": 0.0,
       "last_refuel_timestamp": "2025-12-25 00:00:00",
-      "fuel_level_after_refuel": null,
-      "current_fuel_estimate": null,
-      "actual_cph_last_run": null,
-      "dynamic_cph_trend": null,
-      "tte_hours": null,
-      "tte_deadline_sec": null,
-      "solver_priority": null,
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": null,
-        "fill_volume_l": null
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 500.0,
-          "fuel_before": null,
-          "fuel_after": null
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0019",
-      "data_flags": [
-        "missing_reading",
-        "ghost_site",
-        "fuel_exceeds_capacity"
-      ],
-      "region": "South Basin",
-      "lat": 4.79798,
-      "lon": 13.23164,
-      "total_capacity_liters": 1500.0,
-      "historical_cph": 5.57,
-      "rated_cph_max": 6.81,
-      "gensets_count": 2,
-      "g1_kva": 50.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-04 00:00:00",
-      "fuel_level_after_refuel": null,
-      "current_fuel_estimate": null,
-      "actual_cph_last_run": null,
-      "dynamic_cph_trend": null,
-      "tte_hours": null,
-      "tte_deadline_sec": null,
-      "solver_priority": null,
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": null,
-        "fill_volume_l": null
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1500.0,
-          "fuel_before": null,
-          "fuel_after": null
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0020",
-      "data_flags": [],
-      "region": "South Basin",
-      "lat": 3.989815,
-      "lon": 25.922446,
-      "total_capacity_liters": 500.0,
-      "historical_cph": 2.0,
-      "rated_cph_max": 2.55,
-      "gensets_count": 1,
-      "g1_kva": 30.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-29 00:00:00",
-      "fuel_level_after_refuel": 74.5,
+      "fuel_level_after_refuel": 150.8,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 2.42,
-      "dynamic_cph_trend": 2.57,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1199.0,
-        "fill_volume_l": 500.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 500.0,
-          "fuel_before": 22.3,
-          "fuel_after": 74.5
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0021",
-      "data_flags": [],
-      "region": "East Province",
-      "lat": -0.877056,
-      "lon": 13.587213,
-      "total_capacity_liters": 500.0,
-      "historical_cph": 3.09,
-      "rated_cph_max": 3.34,
-      "gensets_count": 1,
-      "g1_kva": 30.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-22 00:00:00",
-      "fuel_level_after_refuel": 486.9,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 4.42,
-      "dynamic_cph_trend": 4.17,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1199.0,
-        "fill_volume_l": 500.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 500.0,
-          "fuel_before": 146.1,
-          "fuel_after": 486.9
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0022",
-      "data_flags": [],
-      "region": "East Province",
-      "lat": -2.724045,
-      "lon": 10.473289,
-      "total_capacity_liters": 1500.0,
-      "historical_cph": 2.22,
-      "rated_cph_max": 2.55,
-      "gensets_count": 1,
-      "g1_kva": 30.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-01 00:00:00",
-      "fuel_level_after_refuel": 58.1,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 1.83,
-      "dynamic_cph_trend": 1.9,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1798.0,
-        "fill_volume_l": 1500.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1500.0,
-          "fuel_before": 17.4,
-          "fuel_after": 58.1
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0023",
-      "data_flags": [
-        "missing_capacity"
-      ],
-      "region": "North Province",
-      "lat": -2.345336,
-      "lon": 12.168051,
-      "total_capacity_liters": 1500.0,
-      "historical_cph": 3.08,
-      "rated_cph_max": 3.25,
-      "gensets_count": 2,
-      "g1_kva": 30.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-10 00:00:00",
-      "fuel_level_after_refuel": 1265.5,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 4.37,
-      "dynamic_cph_trend": 4.18,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1798.0,
-        "fill_volume_l": 1500.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1500.0,
-          "fuel_before": 379.6,
-          "fuel_after": 1265.5
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0024",
-      "data_flags": [],
-      "region": "Central District",
-      "lat": 4.402631,
-      "lon": 24.740754,
-      "total_capacity_liters": 2000.0,
-      "historical_cph": 4.23,
-      "rated_cph_max": 4.47,
-      "gensets_count": 1,
-      "g1_kva": 30.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-15 00:00:00",
-      "fuel_level_after_refuel": 1153.2,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 3.05,
-      "dynamic_cph_trend": 3.09,
+      "actual_cph_last_run": 1.68,
+      "dynamic_cph_trend": 1.71,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -849,63 +543,63 @@
         {
           "name": "Genset1",
           "capacity_liters": 2000.0,
-          "fuel_before": 346.0,
-          "fuel_after": 1153.2
+          "fuel_before": 45.2,
+          "fuel_after": 150.8
         }
       ]
     },
     {
-      "site_id": "SITE-0025",
+      "site_id": "SITE-0016",
       "data_flags": [],
-      "region": "Central District",
-      "lat": -1.208547,
-      "lon": 24.962691,
-      "total_capacity_liters": 1500.0,
-      "historical_cph": 4.49,
-      "rated_cph_max": 3.87,
-      "gensets_count": 1,
-      "g1_kva": 50.0,
+      "region": "South Basin",
+      "lat": 2.305053,
+      "lon": 25.667231,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 5.39,
+      "rated_cph_max": 6.74,
+      "gensets_count": 2,
+      "g1_kva": 20.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-05 00:00:00",
-      "fuel_level_after_refuel": 760.7,
+      "last_refuel_timestamp": "2025-12-02 00:00:00",
+      "fuel_level_after_refuel": 2.2,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 4.23,
-      "dynamic_cph_trend": 4.17,
+      "actual_cph_last_run": 4.55,
+      "dynamic_cph_trend": 4.85,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1798.0,
-        "fill_volume_l": 1500.0
+        "estimated_max_service_time_sec": 1499.0,
+        "fill_volume_l": 1000.0
       },
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 1500.0,
-          "fuel_before": 228.2,
-          "fuel_after": 760.7
+          "capacity_liters": 1000.0,
+          "fuel_before": 0.7,
+          "fuel_after": 2.2
         }
       ]
     },
     {
-      "site_id": "SITE-0026",
+      "site_id": "SITE-0017",
       "data_flags": [],
-      "region": "South Basin",
-      "lat": 2.960248,
-      "lon": 13.393828,
+      "region": "East Province",
+      "lat": -4.198885,
+      "lon": 13.716499,
       "total_capacity_liters": 500.0,
-      "historical_cph": 2.87,
-      "rated_cph_max": 2.6,
+      "historical_cph": 4.11,
+      "rated_cph_max": 4.4,
       "gensets_count": 1,
-      "g1_kva": 30.0,
+      "g1_kva": 50.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-11 00:00:00",
-      "fuel_level_after_refuel": 303.3,
+      "last_refuel_timestamp": "2025-11-28 00:00:00",
+      "fuel_level_after_refuel": 28.6,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 2.95,
-      "dynamic_cph_trend": 2.94,
+      "actual_cph_last_run": 3.57,
+      "dynamic_cph_trend": 3.33,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -919,30 +613,284 @@
         {
           "name": "Genset1",
           "capacity_liters": 500.0,
-          "fuel_before": 91.0,
-          "fuel_after": 303.3
+          "fuel_before": 8.6,
+          "fuel_after": 28.6
         }
       ]
     },
     {
-      "site_id": "SITE-0027",
+      "site_id": "SITE-0018",
       "data_flags": [
-        "missing_capacity"
+        "fuel_exceeds_capacity"
       ],
-      "region": "West Highlands",
-      "lat": -0.445838,
-      "lon": 27.722738,
-      "total_capacity_liters": 1500.0,
-      "historical_cph": 1.92,
-      "rated_cph_max": 2.45,
-      "gensets_count": 1,
-      "g1_kva": 50.0,
+      "region": "South Basin",
+      "lat": 2.161918,
+      "lon": 14.773719,
+      "total_capacity_liters": 500.0,
+      "historical_cph": 5.74,
+      "rated_cph_max": 6.23,
+      "gensets_count": 2,
+      "g1_kva": 20.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-19 00:00:00",
-      "fuel_level_after_refuel": 465.6,
+      "last_refuel_timestamp": "2025-12-11 00:00:00",
+      "fuel_level_after_refuel": 600.3,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 1.6,
-      "dynamic_cph_trend": 1.54,
+      "actual_cph_last_run": 8.04,
+      "dynamic_cph_trend": 7.77,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1199.0,
+        "fill_volume_l": 500.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 500.0,
+          "fuel_before": 180.1,
+          "fuel_after": 600.3
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0019",
+      "data_flags": [
+        "missing_reading"
+      ],
+      "region": "Central District",
+      "lat": -4.267393,
+      "lon": 14.263086,
+      "total_capacity_liters": 2000.0,
+      "historical_cph": 2.92,
+      "rated_cph_max": 3.43,
+      "gensets_count": 1,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-11-25 00:00:00",
+      "fuel_level_after_refuel": null,
+      "current_fuel_estimate": null,
+      "actual_cph_last_run": null,
+      "dynamic_cph_trend": null,
+      "tte_hours": null,
+      "tte_deadline_sec": null,
+      "solver_priority": null,
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": null,
+        "fill_volume_l": null
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 2000.0,
+          "fuel_before": null,
+          "fuel_after": null
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0020",
+      "data_flags": [
+        "cph_exceeds_rated"
+      ],
+      "region": "Central District",
+      "lat": -2.006212,
+      "lon": 23.267774,
+      "total_capacity_liters": 500.0,
+      "historical_cph": 5.46,
+      "rated_cph_max": 5.38,
+      "gensets_count": 1,
+      "g1_kva": 30.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-11-28 00:00:00",
+      "fuel_level_after_refuel": 416.9,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 3.55,
+      "dynamic_cph_trend": 3.85,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1199.0,
+        "fill_volume_l": 500.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 500.0,
+          "fuel_before": 125.1,
+          "fuel_after": 416.9
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0021",
+      "data_flags": [],
+      "region": "North Province",
+      "lat": -4.492011,
+      "lon": 22.685689,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 2.73,
+      "rated_cph_max": 3.01,
+      "gensets_count": 1,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-11-30 00:00:00",
+      "fuel_level_after_refuel": 203.6,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 2.15,
+      "dynamic_cph_trend": 2.39,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1499.0,
+        "fill_volume_l": 1000.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1000.0,
+          "fuel_before": 61.1,
+          "fuel_after": 203.6
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0022",
+      "data_flags": [
+        "fuel_exceeds_capacity"
+      ],
+      "region": "East Province",
+      "lat": 0.825096,
+      "lon": 12.961876,
+      "total_capacity_liters": 1500.0,
+      "historical_cph": 2.23,
+      "rated_cph_max": 2.28,
+      "gensets_count": 1,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-22 00:00:00",
+      "fuel_level_after_refuel": 1926.1,
+      "current_fuel_estimate": 1347.7,
+      "actual_cph_last_run": 2.32,
+      "dynamic_cph_trend": 2.41,
+      "tte_hours": 559.2,
+      "tte_deadline_sec": 2013120,
+      "solver_priority": "nominal",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 991.0,
+        "fill_volume_l": 152.3
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1500.0,
+          "fuel_before": 577.8,
+          "fuel_after": 1926.1
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0023",
+      "data_flags": [
+        "missing_reading",
+        "cph_exceeds_rated"
+      ],
+      "region": "North Province",
+      "lat": 2.494776,
+      "lon": 28.515276,
+      "total_capacity_liters": 1500.0,
+      "historical_cph": 2.45,
+      "rated_cph_max": 2.27,
+      "gensets_count": 1,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-05 00:00:00",
+      "fuel_level_after_refuel": null,
+      "current_fuel_estimate": null,
+      "actual_cph_last_run": null,
+      "dynamic_cph_trend": null,
+      "tte_hours": null,
+      "tte_deadline_sec": null,
+      "solver_priority": null,
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": null,
+        "fill_volume_l": null
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1500.0,
+          "fuel_before": null,
+          "fuel_after": null
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0024",
+      "data_flags": [],
+      "region": "East Province",
+      "lat": -3.919044,
+      "lon": 27.443336,
+      "total_capacity_liters": 2000.0,
+      "historical_cph": 1.61,
+      "rated_cph_max": 1.88,
+      "gensets_count": 2,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-16 00:00:00",
+      "fuel_level_after_refuel": 1861.6,
+      "current_fuel_estimate": 1312.5,
+      "actual_cph_last_run": 1.34,
+      "dynamic_cph_trend": 1.43,
+      "tte_hours": 917.8,
+      "tte_deadline_sec": 3304080,
+      "solver_priority": "nominal",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1312.0,
+        "fill_volume_l": 687.5
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 2000.0,
+          "fuel_before": 558.5,
+          "fuel_after": 1861.6
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0025",
+      "data_flags": [],
+      "region": "South Basin",
+      "lat": 1.414817,
+      "lon": 17.993568,
+      "total_capacity_liters": 1500.0,
+      "historical_cph": 2.87,
+      "rated_cph_max": 3.44,
+      "gensets_count": 1,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-27 00:00:00",
+      "fuel_level_after_refuel": 35.5,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 3.65,
+      "dynamic_cph_trend": 3.95,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -951,6 +899,187 @@
         "pump_rate_lps": 1.67,
         "estimated_max_service_time_sec": 1798.0,
         "fill_volume_l": 1500.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1500.0,
+          "fuel_before": 10.7,
+          "fuel_after": 35.5
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0026",
+      "data_flags": [
+        "missing_reading"
+      ],
+      "region": "Central District",
+      "lat": -1.863227,
+      "lon": 22.124177,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 4.11,
+      "rated_cph_max": 5.31,
+      "gensets_count": 1,
+      "g1_kva": 30.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-09 00:00:00",
+      "fuel_level_after_refuel": null,
+      "current_fuel_estimate": null,
+      "actual_cph_last_run": null,
+      "dynamic_cph_trend": null,
+      "tte_hours": null,
+      "tte_deadline_sec": null,
+      "solver_priority": null,
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": null,
+        "fill_volume_l": null
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1000.0,
+          "fuel_before": null,
+          "fuel_after": null
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0027",
+      "data_flags": [
+        "missing_reading"
+      ],
+      "region": "West Highlands",
+      "lat": 4.402631,
+      "lon": 24.740754,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 2.65,
+      "rated_cph_max": 3.06,
+      "gensets_count": 1,
+      "g1_kva": 30.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-11-27 00:00:00",
+      "fuel_level_after_refuel": null,
+      "current_fuel_estimate": null,
+      "actual_cph_last_run": null,
+      "dynamic_cph_trend": null,
+      "tte_hours": null,
+      "tte_deadline_sec": null,
+      "solver_priority": null,
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": null,
+        "fill_volume_l": null
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1000.0,
+          "fuel_before": null,
+          "fuel_after": null
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0028",
+      "data_flags": [
+        "fuel_exceeds_capacity"
+      ],
+      "region": "South Basin",
+      "lat": 0.544125,
+      "lon": 13.836802,
+      "total_capacity_liters": 500.0,
+      "historical_cph": 5.77,
+      "rated_cph_max": 7.27,
+      "gensets_count": 2,
+      "g1_kva": 50.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-05 00:00:00",
+      "fuel_level_after_refuel": 635.5,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 5.63,
+      "dynamic_cph_trend": 5.36,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1199.0,
+        "fill_volume_l": 500.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 500.0,
+          "fuel_before": 190.7,
+          "fuel_after": 635.5
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0029",
+      "data_flags": [],
+      "region": "East Province",
+      "lat": -2.862986,
+      "lon": 19.463724,
+      "total_capacity_liters": 1500.0,
+      "historical_cph": 3.33,
+      "rated_cph_max": 4.05,
+      "gensets_count": 1,
+      "g1_kva": 50.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-11 00:00:00",
+      "fuel_level_after_refuel": 315.3,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 3.13,
+      "dynamic_cph_trend": 3.41,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1798.0,
+        "fill_volume_l": 1500.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1500.0,
+          "fuel_before": 94.6,
+          "fuel_after": 315.3
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0030",
+      "data_flags": [],
+      "region": "West Highlands",
+      "lat": 3.497377,
+      "lon": 11.456565,
+      "total_capacity_liters": 1500.0,
+      "historical_cph": 1.92,
+      "rated_cph_max": 2.45,
+      "gensets_count": 2,
+      "g1_kva": 50.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-29 00:00:00",
+      "fuel_level_after_refuel": 465.6,
+      "current_fuel_estimate": 345.4,
+      "actual_cph_last_run": 1.7,
+      "dynamic_cph_trend": 1.67,
+      "tte_hours": 206.8,
+      "tte_deadline_sec": 744480,
+      "solver_priority": "nominal",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1591.0,
+        "fill_volume_l": 1154.6
       },
       "gensets_detail": [
         {
@@ -962,59 +1091,24 @@
       ]
     },
     {
-      "site_id": "SITE-0028",
+      "site_id": "SITE-0031",
       "data_flags": [
-        "missing_reading"
+        "cph_exceeds_rated"
       ],
       "region": "South Basin",
-      "lat": -0.354501,
-      "lon": 21.148116,
+      "lat": 1.959118,
+      "lon": 19.290998,
       "total_capacity_liters": 2000.0,
-      "historical_cph": 2.6,
-      "rated_cph_max": 2.93,
+      "historical_cph": 3.3,
+      "rated_cph_max": 2.88,
       "gensets_count": 1,
-      "g1_kva": 30.0,
+      "g1_kva": 20.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-25 00:00:00",
-      "fuel_level_after_refuel": null,
-      "current_fuel_estimate": null,
-      "actual_cph_last_run": null,
-      "dynamic_cph_trend": null,
-      "tte_hours": null,
-      "tte_deadline_sec": null,
-      "solver_priority": null,
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": null,
-        "fill_volume_l": null
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 2000.0,
-          "fuel_before": null,
-          "fuel_after": null
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0029",
-      "data_flags": [],
-      "region": "East Province",
-      "lat": 3.972081,
-      "lon": 24.873109,
-      "total_capacity_liters": 2000.0,
-      "historical_cph": 4.5,
-      "rated_cph_max": 5.82,
-      "gensets_count": 2,
-      "g1_kva": 30.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-03 00:00:00",
-      "fuel_level_after_refuel": 1900.1,
+      "last_refuel_timestamp": "2025-12-04 00:00:00",
+      "fuel_level_after_refuel": 1785.3,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 4.84,
-      "dynamic_cph_trend": 5.08,
+      "actual_cph_last_run": 2.8,
+      "dynamic_cph_trend": 2.82,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -1028,30 +1122,28 @@
         {
           "name": "Genset1",
           "capacity_liters": 2000.0,
-          "fuel_before": 570.0,
-          "fuel_after": 1900.1
+          "fuel_before": 535.6,
+          "fuel_after": 1785.3
         }
       ]
     },
     {
-      "site_id": "SITE-0030",
-      "data_flags": [
-        "fuel_exceeds_capacity"
-      ],
-      "region": "East Province",
-      "lat": -3.491693,
-      "lon": 17.660706,
+      "site_id": "SITE-0032",
+      "data_flags": [],
+      "region": "South Basin",
+      "lat": 3.614949,
+      "lon": 19.001395,
       "total_capacity_liters": 1500.0,
-      "historical_cph": 4.95,
-      "rated_cph_max": 5.25,
+      "historical_cph": 5.78,
+      "rated_cph_max": 7.2,
       "gensets_count": 1,
       "g1_kva": 50.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-27 00:00:00",
-      "fuel_level_after_refuel": 411.9,
+      "last_refuel_timestamp": "2025-11-26 00:00:00",
+      "fuel_level_after_refuel": 1078.9,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 5.6,
-      "dynamic_cph_trend": 5.94,
+      "actual_cph_last_run": 5.59,
+      "dynamic_cph_trend": 5.85,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -1065,27 +1157,27 @@
         {
           "name": "Genset1",
           "capacity_liters": 1500.0,
-          "fuel_before": 123.6,
-          "fuel_after": 411.9
+          "fuel_before": 323.7,
+          "fuel_after": 1078.9
         }
       ]
     },
     {
-      "site_id": "SITE-0031",
+      "site_id": "SITE-0033",
       "data_flags": [
         "missing_reading",
-        "fuel_exceeds_capacity"
+        "cph_exceeds_rated"
       ],
-      "region": "South Basin",
-      "lat": 3.806567,
-      "lon": 21.513807,
+      "region": "West Highlands",
+      "lat": 3.930268,
+      "lon": 11.611553,
       "total_capacity_liters": 2000.0,
-      "historical_cph": 2.99,
-      "rated_cph_max": 3.09,
-      "gensets_count": 2,
+      "historical_cph": 4.32,
+      "rated_cph_max": 4.05,
+      "gensets_count": 1,
       "g1_kva": 20.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-05 00:00:00",
+      "last_refuel_timestamp": "2025-12-14 00:00:00",
       "fuel_level_after_refuel": null,
       "current_fuel_estimate": null,
       "actual_cph_last_run": null,
@@ -1109,22 +1201,59 @@
       ]
     },
     {
-      "site_id": "SITE-0032",
+      "site_id": "SITE-0034",
+      "data_flags": [
+        "cph_exceeds_rated"
+      ],
+      "region": "South Basin",
+      "lat": 4.46062,
+      "lon": 10.390639,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 4.68,
+      "rated_cph_max": 3.89,
+      "gensets_count": 2,
+      "g1_kva": 30.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-05 00:00:00",
+      "fuel_level_after_refuel": 542.6,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 4.1,
+      "dynamic_cph_trend": 4.55,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1499.0,
+        "fill_volume_l": 1000.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1000.0,
+          "fuel_before": 162.8,
+          "fuel_after": 542.6
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0035",
       "data_flags": [],
       "region": "Central District",
-      "lat": -1.111428,
-      "lon": 23.377472,
+      "lat": -2.270647,
+      "lon": 19.71284,
       "total_capacity_liters": 1500.0,
       "historical_cph": 4.89,
       "rated_cph_max": 6.0,
       "gensets_count": 2,
-      "g1_kva": 50.0,
+      "g1_kva": 30.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-11-27 00:00:00",
+      "last_refuel_timestamp": "2025-11-23 00:00:00",
       "fuel_level_after_refuel": 628.5,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 5.75,
-      "dynamic_cph_trend": 6.16,
+      "actual_cph_last_run": 6.72,
+      "dynamic_cph_trend": 6.5,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -1144,60 +1273,57 @@
       ]
     },
     {
-      "site_id": "SITE-0033",
+      "site_id": "SITE-0036",
       "data_flags": [],
       "region": "South Basin",
-      "lat": -1.726473,
-      "lon": 19.093987,
+      "lat": 3.668514,
+      "lon": 13.634581,
       "total_capacity_liters": 1000.0,
-      "historical_cph": 5.91,
-      "rated_cph_max": 6.31,
+      "historical_cph": 5.28,
+      "rated_cph_max": 6.65,
       "gensets_count": 1,
       "g1_kva": 30.0,
       "g2_kva": 0.0,
       "last_refuel_timestamp": "2025-12-30 00:00:00",
-      "fuel_level_after_refuel": 591.9,
-      "current_fuel_estimate": 376.9,
-      "actual_cph_last_run": 4.28,
-      "dynamic_cph_trend": 4.48,
-      "tte_hours": 84.1,
-      "tte_deadline_sec": 302760,
+      "fuel_level_after_refuel": 534.1,
+      "current_fuel_estimate": 341.6,
+      "actual_cph_last_run": 3.87,
+      "dynamic_cph_trend": 4.01,
+      "tte_hours": 85.2,
+      "tte_deadline_sec": 306720,
       "solver_priority": "nominal",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1273.0,
-        "fill_volume_l": 623.1
+        "estimated_max_service_time_sec": 1294.0,
+        "fill_volume_l": 658.4
       },
       "gensets_detail": [
         {
           "name": "Genset1",
           "capacity_liters": 1000.0,
-          "fuel_before": 177.6,
-          "fuel_after": 591.9
+          "fuel_before": 160.2,
+          "fuel_after": 534.1
         }
       ]
     },
     {
-      "site_id": "SITE-0034",
-      "data_flags": [
-        "missing_capacity",
-        "fuel_exceeds_capacity"
-      ],
+      "site_id": "SITE-0037",
+      "data_flags": [],
       "region": "South Basin",
-      "lat": -2.527167,
-      "lon": 26.784577,
+      "lat": 4.999078,
+      "lon": 16.999207,
       "total_capacity_liters": 1500.0,
-      "historical_cph": 5.26,
-      "rated_cph_max": 5.44,
+      "historical_cph": 3.02,
+      "rated_cph_max": 3.74,
       "gensets_count": 1,
-      "g1_kva": 20.0,
+      "g1_kva": 50.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-09 00:00:00",
-      "fuel_level_after_refuel": 78.1,
+      "last_refuel_timestamp": "2025-12-01 00:00:00",
+      "fuel_level_after_refuel": 1426.8,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 4.17,
-      "dynamic_cph_trend": 4.51,
+      "actual_cph_last_run": 1.95,
+      "dynamic_cph_trend": 2.15,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -1211,28 +1337,30 @@
         {
           "name": "Genset1",
           "capacity_liters": 1500.0,
-          "fuel_before": 23.4,
-          "fuel_after": 78.1
+          "fuel_before": 428.0,
+          "fuel_after": 1426.8
         }
       ]
     },
     {
-      "site_id": "SITE-0035",
-      "data_flags": [],
+      "site_id": "SITE-0038",
+      "data_flags": [
+        "cph_exceeds_rated"
+      ],
       "region": "North Province",
-      "lat": 0.757967,
-      "lon": 28.160523,
+      "lat": -1.311048,
+      "lon": 22.117854,
       "total_capacity_liters": 1000.0,
-      "historical_cph": 3.59,
-      "rated_cph_max": 3.33,
-      "gensets_count": 2,
-      "g1_kva": 30.0,
+      "historical_cph": 2.4,
+      "rated_cph_max": 1.94,
+      "gensets_count": 1,
+      "g1_kva": 20.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-24 00:00:00",
-      "fuel_level_after_refuel": 605.9,
+      "last_refuel_timestamp": "2025-12-18 00:00:00",
+      "fuel_level_after_refuel": 126.2,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 4.86,
-      "dynamic_cph_trend": 4.47,
+      "actual_cph_last_run": 2.69,
+      "dynamic_cph_trend": 2.46,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -1246,28 +1374,28 @@
         {
           "name": "Genset1",
           "capacity_liters": 1000.0,
-          "fuel_before": 181.8,
-          "fuel_after": 605.9
+          "fuel_before": 37.9,
+          "fuel_after": 126.2
         }
       ]
     },
     {
-      "site_id": "SITE-0036",
+      "site_id": "SITE-0039",
       "data_flags": [],
-      "region": "East Province",
-      "lat": -1.527962,
-      "lon": 18.56756,
+      "region": "North Province",
+      "lat": -3.980987,
+      "lon": 25.449618,
       "total_capacity_liters": 500.0,
-      "historical_cph": 4.16,
-      "rated_cph_max": 5.06,
+      "historical_cph": 5.68,
+      "rated_cph_max": 6.18,
       "gensets_count": 1,
-      "g1_kva": 20.0,
+      "g1_kva": 50.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-12 00:00:00",
-      "fuel_level_after_refuel": 348.6,
+      "last_refuel_timestamp": "2025-11-24 00:00:00",
+      "fuel_level_after_refuel": 187.7,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 5.4,
-      "dynamic_cph_trend": 5.39,
+      "actual_cph_last_run": 7.1,
+      "dynamic_cph_trend": 6.72,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -1281,67 +1409,65 @@
         {
           "name": "Genset1",
           "capacity_liters": 500.0,
-          "fuel_before": 104.6,
-          "fuel_after": 348.6
+          "fuel_before": 56.3,
+          "fuel_after": 187.7
         }
       ]
     },
     {
-      "site_id": "SITE-0037",
+      "site_id": "SITE-0040",
       "data_flags": [
-        "missing_reading"
+        "cph_exceeds_rated"
       ],
       "region": "Central District",
-      "lat": 2.337953,
-      "lon": 29.309475,
-      "total_capacity_liters": 500.0,
-      "historical_cph": 5.32,
-      "rated_cph_max": 6.44,
-      "gensets_count": 1,
-      "g1_kva": 50.0,
+      "lat": 3.287073,
+      "lon": 24.146173,
+      "total_capacity_liters": 2000.0,
+      "historical_cph": 4.48,
+      "rated_cph_max": 3.74,
+      "gensets_count": 2,
+      "g1_kva": 20.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-08 00:00:00",
-      "fuel_level_after_refuel": null,
-      "current_fuel_estimate": null,
-      "actual_cph_last_run": null,
-      "dynamic_cph_trend": null,
-      "tte_hours": null,
-      "tte_deadline_sec": null,
-      "solver_priority": null,
+      "last_refuel_timestamp": "2025-12-04 00:00:00",
+      "fuel_level_after_refuel": 25.3,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 6.44,
+      "dynamic_cph_trend": 6.15,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": null,
-        "fill_volume_l": null
+        "estimated_max_service_time_sec": 2098.0,
+        "fill_volume_l": 2000.0
       },
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 500.0,
-          "fuel_before": null,
-          "fuel_after": null
+          "capacity_liters": 2000.0,
+          "fuel_before": 7.6,
+          "fuel_after": 25.3
         }
       ]
     },
     {
-      "site_id": "SITE-0038",
-      "data_flags": [
-        "missing_capacity"
-      ],
-      "region": "West Highlands",
-      "lat": 1.103317,
-      "lon": 17.579786,
+      "site_id": "SITE-0041",
+      "data_flags": [],
+      "region": "Central District",
+      "lat": -0.352915,
+      "lon": 22.206634,
       "total_capacity_liters": 2000.0,
       "historical_cph": 3.59,
       "rated_cph_max": 4.35,
-      "gensets_count": 1,
+      "gensets_count": 2,
       "g1_kva": 30.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-16 00:00:00",
+      "last_refuel_timestamp": "2025-12-14 00:00:00",
       "fuel_level_after_refuel": 644.6,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 4.92,
-      "dynamic_cph_trend": 4.6,
+      "actual_cph_last_run": 4.28,
+      "dynamic_cph_trend": 4.73,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -1361,201 +1487,61 @@
       ]
     },
     {
-      "site_id": "SITE-0039",
-      "data_flags": [],
-      "region": "East Province",
-      "lat": 0.551762,
-      "lon": 14.806479,
-      "total_capacity_liters": 2000.0,
-      "historical_cph": 2.45,
-      "rated_cph_max": 2.94,
+      "site_id": "SITE-0042",
+      "data_flags": [
+        "cph_exceeds_rated"
+      ],
+      "region": "Central District",
+      "lat": -4.14387,
+      "lon": 24.401493,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 3.69,
+      "rated_cph_max": 3.61,
       "gensets_count": 2,
       "g1_kva": 50.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-14 00:00:00",
-      "fuel_level_after_refuel": 1760.6,
-      "current_fuel_estimate": 607.2,
-      "actual_cph_last_run": 2.78,
-      "dynamic_cph_trend": 2.67,
-      "tte_hours": 227.4,
-      "tte_deadline_sec": 818640,
-      "solver_priority": "nominal",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1734.0,
-        "fill_volume_l": 1392.8
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 2000.0,
-          "fuel_before": 528.2,
-          "fuel_after": 1760.6
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0040",
-      "data_flags": [],
-      "region": "South Basin",
-      "lat": -1.481895,
-      "lon": 19.074905,
-      "total_capacity_liters": 500.0,
-      "historical_cph": 1.92,
-      "rated_cph_max": 1.75,
-      "gensets_count": 1,
-      "g1_kva": 30.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-11-24 00:00:00",
-      "fuel_level_after_refuel": 153.1,
+      "last_refuel_timestamp": "2025-11-26 00:00:00",
+      "fuel_level_after_refuel": 279.7,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 1.74,
-      "dynamic_cph_trend": 1.84,
+      "actual_cph_last_run": 2.74,
+      "dynamic_cph_trend": 2.61,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1199.0,
-        "fill_volume_l": 500.0
+        "estimated_max_service_time_sec": 1499.0,
+        "fill_volume_l": 1000.0
       },
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 500.0,
-          "fuel_before": 45.9,
-          "fuel_after": 153.1
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0041",
-      "data_flags": [],
-      "region": "East Province",
-      "lat": 4.805106,
-      "lon": 26.652567,
-      "total_capacity_liters": 1500.0,
-      "historical_cph": 2.04,
-      "rated_cph_max": 2.18,
-      "gensets_count": 1,
-      "g1_kva": 20.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-18 00:00:00",
-      "fuel_level_after_refuel": 277.7,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 2.41,
-      "dynamic_cph_trend": 2.48,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1798.0,
-        "fill_volume_l": 1500.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1500.0,
-          "fuel_before": 83.3,
-          "fuel_after": 277.7
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0042",
-      "data_flags": [
-        "missing_reading"
-      ],
-      "region": "Central District",
-      "lat": -0.091213,
-      "lon": 27.454395,
-      "total_capacity_liters": 500.0,
-      "historical_cph": 4.69,
-      "rated_cph_max": 4.05,
-      "gensets_count": 1,
-      "g1_kva": 30.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-28 00:00:00",
-      "fuel_level_after_refuel": null,
-      "current_fuel_estimate": null,
-      "actual_cph_last_run": null,
-      "dynamic_cph_trend": null,
-      "tte_hours": null,
-      "tte_deadline_sec": null,
-      "solver_priority": null,
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": null,
-        "fill_volume_l": null
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 500.0,
-          "fuel_before": null,
-          "fuel_after": null
+          "capacity_liters": 1000.0,
+          "fuel_before": 83.9,
+          "fuel_after": 279.7
         }
       ]
     },
     {
       "site_id": "SITE-0043",
       "data_flags": [
-        "fuel_exceeds_capacity"
+        "cph_exceeds_rated"
       ],
       "region": "South Basin",
-      "lat": -3.508024,
-      "lon": 21.256792,
+      "lat": -0.744962,
+      "lon": 24.918709,
       "total_capacity_liters": 2000.0,
-      "historical_cph": 3.03,
-      "rated_cph_max": 3.89,
+      "historical_cph": 3.52,
+      "rated_cph_max": 2.85,
       "gensets_count": 1,
-      "g1_kva": 20.0,
+      "g1_kva": 30.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-24 00:00:00",
-      "fuel_level_after_refuel": 1723.4,
-      "current_fuel_estimate": 982.3,
-      "actual_cph_last_run": 4.24,
-      "dynamic_cph_trend": 3.86,
-      "tte_hours": 254.5,
-      "tte_deadline_sec": 916200,
-      "solver_priority": "nominal",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1509.0,
-        "fill_volume_l": 1017.7
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 2000.0,
-          "fuel_before": 517.0,
-          "fuel_after": 1723.4
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0044",
-      "data_flags": [],
-      "region": "North Province",
-      "lat": -4.397697,
-      "lon": 29.202176,
-      "total_capacity_liters": 2000.0,
-      "historical_cph": 4.23,
-      "rated_cph_max": 5.06,
-      "gensets_count": 1,
-      "g1_kva": 20.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-03 00:00:00",
-      "fuel_level_after_refuel": 1045.1,
+      "last_refuel_timestamp": "2025-12-08 00:00:00",
+      "fuel_level_after_refuel": 808.8,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 5.79,
-      "dynamic_cph_trend": 5.65,
+      "actual_cph_last_run": 3.78,
+      "dynamic_cph_trend": 3.63,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -1569,68 +1555,30 @@
         {
           "name": "Genset1",
           "capacity_liters": 2000.0,
-          "fuel_before": 313.5,
-          "fuel_after": 1045.1
+          "fuel_before": 242.6,
+          "fuel_after": 808.8
         }
       ]
     },
     {
-      "site_id": "SITE-0045",
+      "site_id": "SITE-0044",
       "data_flags": [
-        "missing_reading",
-        "fuel_exceeds_capacity"
+        "cph_exceeds_rated"
       ],
       "region": "Central District",
-      "lat": -2.118951,
-      "lon": 15.654367,
-      "total_capacity_liters": 500.0,
-      "historical_cph": 2.21,
-      "rated_cph_max": 1.96,
-      "gensets_count": 2,
+      "lat": -2.235004,
+      "lon": 21.791738,
+      "total_capacity_liters": 1500.0,
+      "historical_cph": 2.63,
+      "rated_cph_max": 2.26,
+      "gensets_count": 1,
       "g1_kva": 20.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-31 00:00:00",
-      "fuel_level_after_refuel": null,
-      "current_fuel_estimate": null,
-      "actual_cph_last_run": null,
-      "dynamic_cph_trend": null,
-      "tte_hours": null,
-      "tte_deadline_sec": null,
-      "solver_priority": null,
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": null,
-        "fill_volume_l": null
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 500.0,
-          "fuel_before": null,
-          "fuel_after": null
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0046",
-      "data_flags": [
-        "fuel_exceeds_capacity"
-      ],
-      "region": "East Province",
-      "lat": -4.40362,
-      "lon": 25.852571,
-      "total_capacity_liters": 1500.0,
-      "historical_cph": 5.05,
-      "rated_cph_max": 5.62,
-      "gensets_count": 1,
-      "g1_kva": 30.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-04 00:00:00",
-      "fuel_level_after_refuel": 1400.5,
+      "last_refuel_timestamp": "2025-12-20 00:00:00",
+      "fuel_level_after_refuel": 179.3,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 3.64,
-      "dynamic_cph_trend": 3.94,
+      "actual_cph_last_run": 2.34,
+      "dynamic_cph_trend": 2.19,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -1644,8 +1592,84 @@
         {
           "name": "Genset1",
           "capacity_liters": 1500.0,
-          "fuel_before": 420.1,
-          "fuel_after": 1400.5
+          "fuel_before": 53.8,
+          "fuel_after": 179.3
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0045",
+      "data_flags": [
+        "cph_exceeds_rated",
+        "fuel_exceeds_capacity"
+      ],
+      "region": "Central District",
+      "lat": -3.974124,
+      "lon": 10.245308,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 3.12,
+      "rated_cph_max": 2.97,
+      "gensets_count": 1,
+      "g1_kva": 30.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-23 00:00:00",
+      "fuel_level_after_refuel": 1025.8,
+      "current_fuel_estimate": 252.5,
+      "actual_cph_last_run": 3.56,
+      "dynamic_cph_trend": 3.58,
+      "tte_hours": 70.5,
+      "tte_deadline_sec": 253800,
+      "solver_priority": "planned",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1348.0,
+        "fill_volume_l": 747.5
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1000.0,
+          "fuel_before": 307.7,
+          "fuel_after": 1025.8
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0046",
+      "data_flags": [
+        "cph_exceeds_rated",
+        "fuel_exceeds_capacity"
+      ],
+      "region": "Central District",
+      "lat": 4.491256,
+      "lon": 11.703618,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 5.84,
+      "rated_cph_max": 5.41,
+      "gensets_count": 1,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-28 00:00:00",
+      "fuel_level_after_refuel": 1152.6,
+      "current_fuel_estimate": 700.4,
+      "actual_cph_last_run": 4.76,
+      "dynamic_cph_trend": 4.71,
+      "tte_hours": 148.7,
+      "tte_deadline_sec": 535320,
+      "solver_priority": "nominal",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1079.0,
+        "fill_volume_l": 299.6
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1000.0,
+          "fuel_before": 345.8,
+          "fuel_after": 1152.6
         }
       ]
     },
@@ -1653,6 +1677,115 @@
       "site_id": "SITE-0047",
       "data_flags": [
         "cph_exceeds_rated"
+      ],
+      "region": "South Basin",
+      "lat": 2.400893,
+      "lon": 28.951804,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 4.99,
+      "rated_cph_max": 4.94,
+      "gensets_count": 1,
+      "g1_kva": 50.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-11-25 00:00:00",
+      "fuel_level_after_refuel": 297.4,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 5.33,
+      "dynamic_cph_trend": 5.66,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1499.0,
+        "fill_volume_l": 1000.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1000.0,
+          "fuel_before": 89.2,
+          "fuel_after": 297.4
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0048",
+      "data_flags": [],
+      "region": "North Province",
+      "lat": 2.029876,
+      "lon": 19.080627,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 2.58,
+      "rated_cph_max": 2.78,
+      "gensets_count": 1,
+      "g1_kva": 30.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-29 00:00:00",
+      "fuel_level_after_refuel": 408.5,
+      "current_fuel_estimate": 248.7,
+      "actual_cph_last_run": 2.35,
+      "dynamic_cph_trend": 2.22,
+      "tte_hours": 112.0,
+      "tte_deadline_sec": 403200,
+      "solver_priority": "nominal",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1350.0,
+        "fill_volume_l": 751.3
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1000.0,
+          "fuel_before": 122.5,
+          "fuel_after": 408.5
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0049",
+      "data_flags": [
+        "missing_capacity"
+      ],
+      "region": "West Highlands",
+      "lat": 3.242403,
+      "lon": 28.423851,
+      "total_capacity_liters": 0.0,
+      "historical_cph": 3.41,
+      "rated_cph_max": 3.66,
+      "gensets_count": 2,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-21 00:00:00",
+      "fuel_level_after_refuel": 908.4,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 4.25,
+      "dynamic_cph_trend": 4.28,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": null,
+        "fill_volume_l": null
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 0.0,
+          "fuel_before": 272.5,
+          "fuel_after": 908.4
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0050",
+      "data_flags": [
+        "fuel_exceeds_capacity"
       ],
       "region": "Central District",
       "lat": 1.742984,
@@ -1663,48 +1796,48 @@
       "gensets_count": 1,
       "g1_kva": 50.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-29 00:00:00",
-      "fuel_level_after_refuel": 160.9,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 8.08,
-      "dynamic_cph_trend": 7.59,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
+      "last_refuel_timestamp": "2025-12-15 00:00:00",
+      "fuel_level_after_refuel": 2270.6,
+      "current_fuel_estimate": 589.6,
+      "actual_cph_last_run": 4.38,
+      "dynamic_cph_trend": 4.12,
+      "tte_hours": 143.1,
+      "tte_deadline_sec": 515160,
+      "solver_priority": "nominal",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 2098.0,
-        "fill_volume_l": 2000.0
+        "estimated_max_service_time_sec": 1745.0,
+        "fill_volume_l": 1410.4
       },
       "gensets_detail": [
         {
           "name": "Genset1",
           "capacity_liters": 2000.0,
-          "fuel_before": 48.3,
-          "fuel_after": 160.9
+          "fuel_before": 681.2,
+          "fuel_after": 2270.6
         }
       ]
     },
     {
-      "site_id": "SITE-0048",
+      "site_id": "SITE-0051",
       "data_flags": [
-        "fuel_exceeds_capacity"
+        "cph_exceeds_rated"
       ],
       "region": "West Highlands",
-      "lat": -1.520389,
-      "lon": 16.666168,
+      "lat": -4.087576,
+      "lon": 16.959221,
       "total_capacity_liters": 500.0,
       "historical_cph": 4.93,
       "rated_cph_max": 4.38,
       "gensets_count": 1,
-      "g1_kva": 20.0,
+      "g1_kva": 30.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-14 00:00:00",
+      "last_refuel_timestamp": "2025-12-04 00:00:00",
       "fuel_level_after_refuel": 221.1,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 3.94,
-      "dynamic_cph_trend": 4.08,
+      "actual_cph_last_run": 5.83,
+      "dynamic_cph_trend": 5.64,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -1724,268 +1857,95 @@
       ]
     },
     {
-      "site_id": "SITE-0049",
-      "data_flags": [],
-      "region": "South Basin",
-      "lat": 4.881192,
-      "lon": 23.153208,
-      "total_capacity_liters": 1500.0,
-      "historical_cph": 4.48,
-      "rated_cph_max": 4.48,
-      "gensets_count": 2,
-      "g1_kva": 30.0,
+      "site_id": "SITE-0052",
+      "data_flags": [
+        "missing_capacity"
+      ],
+      "region": "East Province",
+      "lat": 4.701847,
+      "lon": 18.083501,
+      "total_capacity_liters": 0.0,
+      "historical_cph": 3.35,
+      "rated_cph_max": 3.51,
+      "gensets_count": 1,
+      "g1_kva": 50.0,
       "g2_kva": 0.0,
       "last_refuel_timestamp": "2025-12-26 00:00:00",
-      "fuel_level_after_refuel": 55.0,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 3.75,
-      "dynamic_cph_trend": 4.12,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
+      "fuel_level_after_refuel": 600.7,
+      "current_fuel_estimate": 157.2,
+      "actual_cph_last_run": 3.31,
+      "dynamic_cph_trend": 3.08,
+      "tte_hours": 51.0,
+      "tte_deadline_sec": 183600,
+      "solver_priority": "planned",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1798.0,
-        "fill_volume_l": 1500.0
+        "estimated_max_service_time_sec": null,
+        "fill_volume_l": null
       },
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 1500.0,
-          "fuel_before": 16.5,
-          "fuel_after": 55.0
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0050",
-      "data_flags": [
-        "fuel_exceeds_capacity"
-      ],
-      "region": "West Highlands",
-      "lat": 4.731468,
-      "lon": 22.177433,
-      "total_capacity_liters": 1500.0,
-      "historical_cph": 4.3,
-      "rated_cph_max": 4.51,
-      "gensets_count": 1,
-      "g1_kva": 50.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-14 00:00:00",
-      "fuel_level_after_refuel": 77.4,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 4.34,
-      "dynamic_cph_trend": 4.66,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1798.0,
-        "fill_volume_l": 1500.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1500.0,
-          "fuel_before": 23.2,
-          "fuel_after": 77.4
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0051",
-      "data_flags": [],
-      "region": "West Highlands",
-      "lat": 2.054116,
-      "lon": 18.309807,
-      "total_capacity_liters": 500.0,
-      "historical_cph": 3.99,
-      "rated_cph_max": 3.38,
-      "gensets_count": 2,
-      "g1_kva": 30.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-02 00:00:00",
-      "fuel_level_after_refuel": 456.5,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 5.16,
-      "dynamic_cph_trend": 5.44,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1199.0,
-        "fill_volume_l": 500.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 500.0,
-          "fuel_before": 136.9,
-          "fuel_after": 456.5
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0052",
-      "data_flags": [],
-      "region": "West Highlands",
-      "lat": 3.205495,
-      "lon": 15.65678,
-      "total_capacity_liters": 1000.0,
-      "historical_cph": 3.23,
-      "rated_cph_max": 4.07,
-      "gensets_count": 1,
-      "g1_kva": 50.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-27 00:00:00",
-      "fuel_level_after_refuel": 879.3,
-      "current_fuel_estimate": 532.5,
-      "actual_cph_last_run": 2.94,
-      "dynamic_cph_trend": 2.89,
-      "tte_hours": 184.3,
-      "tte_deadline_sec": 663480,
-      "solver_priority": "nominal",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1180.0,
-        "fill_volume_l": 467.5
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1000.0,
-          "fuel_before": 263.8,
-          "fuel_after": 879.3
+          "capacity_liters": 0.0,
+          "fuel_before": 180.2,
+          "fuel_after": 600.7
         }
       ]
     },
     {
       "site_id": "SITE-0053",
-      "data_flags": [],
+      "data_flags": [
+        "missing_capacity"
+      ],
       "region": "South Basin",
-      "lat": -2.664376,
-      "lon": 25.51089,
-      "total_capacity_liters": 1000.0,
-      "historical_cph": 3.51,
-      "rated_cph_max": 3.66,
+      "lat": -0.618839,
+      "lon": 23.965001,
+      "total_capacity_liters": 0.0,
+      "historical_cph": 1.74,
+      "rated_cph_max": 1.84,
       "gensets_count": 1,
-      "g1_kva": 30.0,
+      "g1_kva": 20.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-07 00:00:00",
-      "fuel_level_after_refuel": 762.9,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 3.76,
-      "dynamic_cph_trend": 3.58,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
+      "last_refuel_timestamp": "2025-12-14 00:00:00",
+      "fuel_level_after_refuel": 997.0,
+      "current_fuel_estimate": 180.5,
+      "actual_cph_last_run": 2.07,
+      "dynamic_cph_trend": 1.89,
+      "tte_hours": 95.5,
+      "tte_deadline_sec": 343800,
+      "solver_priority": "nominal",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1499.0,
-        "fill_volume_l": 1000.0
+        "estimated_max_service_time_sec": null,
+        "fill_volume_l": null
       },
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 1000.0,
-          "fuel_before": 228.9,
-          "fuel_after": 762.9
+          "capacity_liters": 0.0,
+          "fuel_before": 299.1,
+          "fuel_after": 997.0
         }
       ]
     },
     {
       "site_id": "SITE-0054",
-      "data_flags": [],
-      "region": "South Basin",
-      "lat": -4.002883,
-      "lon": 28.208834,
-      "total_capacity_liters": 2000.0,
-      "historical_cph": 5.95,
-      "rated_cph_max": 7.12,
-      "gensets_count": 1,
-      "g1_kva": 50.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-29 00:00:00",
-      "fuel_level_after_refuel": 304.2,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 4.36,
-      "dynamic_cph_trend": 4.69,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 2098.0,
-        "fill_volume_l": 2000.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 2000.0,
-          "fuel_before": 91.3,
-          "fuel_after": 304.2
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0055",
-      "data_flags": [],
-      "region": "East Province",
-      "lat": 2.187174,
-      "lon": 25.188036,
-      "total_capacity_liters": 500.0,
-      "historical_cph": 3.61,
-      "rated_cph_max": 4.64,
-      "gensets_count": 1,
-      "g1_kva": 50.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-26 00:00:00",
-      "fuel_level_after_refuel": 346.4,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 4.28,
-      "dynamic_cph_trend": 4.68,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1199.0,
-        "fill_volume_l": 500.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 500.0,
-          "fuel_before": 103.9,
-          "fuel_after": 346.4
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0056",
       "data_flags": [
         "missing_reading",
-        "fuel_exceeds_capacity"
+        "cph_exceeds_rated"
       ],
-      "region": "Central District",
-      "lat": 2.961435,
-      "lon": 15.867356,
+      "region": "West Highlands",
+      "lat": 4.129299,
+      "lon": 19.228958,
       "total_capacity_liters": 1000.0,
-      "historical_cph": 4.86,
-      "rated_cph_max": 4.94,
+      "historical_cph": 4.69,
+      "rated_cph_max": 4.48,
       "gensets_count": 1,
-      "g1_kva": 30.0,
+      "g1_kva": 50.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-25 00:00:00",
+      "last_refuel_timestamp": "2025-12-17 00:00:00",
       "fuel_level_after_refuel": null,
       "current_fuel_estimate": null,
       "actual_cph_last_run": null,
@@ -2009,22 +1969,96 @@
       ]
     },
     {
-      "site_id": "SITE-0057",
-      "data_flags": [],
+      "site_id": "SITE-0055",
+      "data_flags": [
+        "cph_exceeds_rated"
+      ],
       "region": "East Province",
-      "lat": -2.678116,
-      "lon": 22.758093,
-      "total_capacity_liters": 1000.0,
-      "historical_cph": 3.89,
-      "rated_cph_max": 4.21,
+      "lat": 4.218681,
+      "lon": 20.164818,
+      "total_capacity_liters": 2000.0,
+      "historical_cph": 5.7,
+      "rated_cph_max": 5.39,
+      "gensets_count": 1,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-02 00:00:00",
+      "fuel_level_after_refuel": 831.0,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 5.91,
+      "dynamic_cph_trend": 6.19,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 2098.0,
+        "fill_volume_l": 2000.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 2000.0,
+          "fuel_before": 249.3,
+          "fuel_after": 831.0
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0056",
+      "data_flags": [],
+      "region": "South Basin",
+      "lat": -0.156586,
+      "lon": 16.648799,
+      "total_capacity_liters": 1500.0,
+      "historical_cph": 5.7,
+      "rated_cph_max": 6.01,
       "gensets_count": 2,
       "g1_kva": 30.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-26 00:00:00",
-      "fuel_level_after_refuel": 170.0,
+      "last_refuel_timestamp": "2025-11-30 00:00:00",
+      "fuel_level_after_refuel": 424.3,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 4.53,
-      "dynamic_cph_trend": 4.38,
+      "actual_cph_last_run": 8.08,
+      "dynamic_cph_trend": 7.44,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1798.0,
+        "fill_volume_l": 1500.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1500.0,
+          "fuel_before": 127.3,
+          "fuel_after": 424.3
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0057",
+      "data_flags": [
+        "cph_exceeds_rated"
+      ],
+      "region": "East Province",
+      "lat": 3.207476,
+      "lon": 29.616363,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 4.07,
+      "rated_cph_max": 3.73,
+      "gensets_count": 2,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-07 00:00:00",
+      "fuel_level_after_refuel": 43.6,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 3.65,
+      "dynamic_cph_trend": 3.95,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -2038,28 +2072,28 @@
         {
           "name": "Genset1",
           "capacity_liters": 1000.0,
-          "fuel_before": 51.0,
-          "fuel_after": 170.0
+          "fuel_before": 13.1,
+          "fuel_after": 43.6
         }
       ]
     },
     {
       "site_id": "SITE-0058",
       "data_flags": [],
-      "region": "South Basin",
-      "lat": 4.993736,
-      "lon": 27.066709,
+      "region": "West Highlands",
+      "lat": -4.251718,
+      "lon": 25.630506,
       "total_capacity_liters": 1500.0,
-      "historical_cph": 4.55,
-      "rated_cph_max": 4.0,
+      "historical_cph": 5.41,
+      "rated_cph_max": 6.69,
       "gensets_count": 1,
-      "g1_kva": 20.0,
+      "g1_kva": 30.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-11-24 00:00:00",
-      "fuel_level_after_refuel": 518.3,
+      "last_refuel_timestamp": "2025-12-05 00:00:00",
+      "fuel_level_after_refuel": 788.9,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 4.04,
-      "dynamic_cph_trend": 4.14,
+      "actual_cph_last_run": 7.26,
+      "dynamic_cph_trend": 7.09,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -2073,113 +2107,119 @@
         {
           "name": "Genset1",
           "capacity_liters": 1500.0,
-          "fuel_before": 155.5,
-          "fuel_after": 518.3
+          "fuel_before": 236.7,
+          "fuel_after": 788.9
         }
       ]
     },
     {
       "site_id": "SITE-0059",
-      "data_flags": [],
-      "region": "Central District",
-      "lat": 2.451722,
-      "lon": 26.656778,
-      "total_capacity_liters": 1500.0,
-      "historical_cph": 5.97,
-      "rated_cph_max": 5.66,
+      "data_flags": [
+        "ghost_site"
+      ],
+      "region": "South Basin",
+      "lat": -4.315793,
+      "lon": 22.62322,
+      "total_capacity_liters": 500.0,
+      "historical_cph": 5.33,
+      "rated_cph_max": 6.54,
       "gensets_count": 1,
       "g1_kva": 20.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-14 00:00:00",
-      "fuel_level_after_refuel": 987.3,
+      "last_refuel_timestamp": "2025-11-30 00:00:00",
+      "fuel_level_after_refuel": 190.0,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 4.3,
-      "dynamic_cph_trend": 4.21,
+      "actual_cph_last_run": 7.33,
+      "dynamic_cph_trend": 6.99,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1798.0,
-        "fill_volume_l": 1500.0
+        "estimated_max_service_time_sec": 1199.0,
+        "fill_volume_l": 500.0
       },
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 1500.0,
-          "fuel_before": 296.2,
-          "fuel_after": 987.3
+          "capacity_liters": 500.0,
+          "fuel_before": 57.0,
+          "fuel_after": 190.0
         }
       ]
     },
     {
       "site_id": "SITE-0060",
-      "data_flags": [],
-      "region": "Central District",
-      "lat": 0.795738,
-      "lon": 24.647195,
-      "total_capacity_liters": 1000.0,
-      "historical_cph": 4.36,
-      "rated_cph_max": 4.84,
+      "data_flags": [
+        "missing_reading"
+      ],
+      "region": "South Basin",
+      "lat": -4.54009,
+      "lon": 25.922869,
+      "total_capacity_liters": 500.0,
+      "historical_cph": 4.92,
+      "rated_cph_max": 5.67,
       "gensets_count": 1,
       "g1_kva": 30.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-23 00:00:00",
-      "fuel_level_after_refuel": 720.9,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 4.8,
-      "dynamic_cph_trend": 4.97,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
+      "last_refuel_timestamp": "2025-12-12 00:00:00",
+      "fuel_level_after_refuel": null,
+      "current_fuel_estimate": null,
+      "actual_cph_last_run": null,
+      "dynamic_cph_trend": null,
+      "tte_hours": null,
+      "tte_deadline_sec": null,
+      "solver_priority": null,
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1499.0,
-        "fill_volume_l": 1000.0
+        "estimated_max_service_time_sec": null,
+        "fill_volume_l": null
       },
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 1000.0,
-          "fuel_before": 216.3,
-          "fuel_after": 720.9
+          "capacity_liters": 500.0,
+          "fuel_before": null,
+          "fuel_after": null
         }
       ]
     },
     {
       "site_id": "SITE-0061",
-      "data_flags": [],
-      "region": "South Basin",
-      "lat": 3.064885,
-      "lon": 24.931187,
-      "total_capacity_liters": 1000.0,
-      "historical_cph": 2.4,
-      "rated_cph_max": 2.86,
-      "gensets_count": 1,
-      "g1_kva": 20.0,
+      "data_flags": [
+        "missing_capacity"
+      ],
+      "region": "Central District",
+      "lat": 4.12829,
+      "lon": 12.862354,
+      "total_capacity_liters": 0.0,
+      "historical_cph": 2.16,
+      "rated_cph_max": 2.3,
+      "gensets_count": 2,
+      "g1_kva": 50.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-11-29 00:00:00",
-      "fuel_level_after_refuel": 365.9,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 3.19,
-      "dynamic_cph_trend": 3.21,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
+      "last_refuel_timestamp": "2025-12-07 00:00:00",
+      "fuel_level_after_refuel": 1585.0,
+      "current_fuel_estimate": 115.0,
+      "actual_cph_last_run": 2.33,
+      "dynamic_cph_trend": 2.45,
+      "tte_hours": 46.9,
+      "tte_deadline_sec": 168840,
+      "solver_priority": "planned",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1499.0,
-        "fill_volume_l": 1000.0
+        "estimated_max_service_time_sec": null,
+        "fill_volume_l": null
       },
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 1000.0,
-          "fuel_before": 109.8,
-          "fuel_after": 365.9
+          "capacity_liters": 0.0,
+          "fuel_before": 475.5,
+          "fuel_after": 1585.0
         }
       ]
     },
@@ -2188,125 +2228,132 @@
       "data_flags": [
         "fuel_exceeds_capacity"
       ],
-      "region": "North Province",
-      "lat": 0.365723,
-      "lon": 19.095721,
-      "total_capacity_liters": 1000.0,
-      "historical_cph": 4.89,
-      "rated_cph_max": 4.46,
+      "region": "Central District",
+      "lat": -2.499018,
+      "lon": 26.906079,
+      "total_capacity_liters": 500.0,
+      "historical_cph": 5.55,
+      "rated_cph_max": 5.73,
       "gensets_count": 1,
-      "g1_kva": 50.0,
+      "g1_kva": 30.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-06 00:00:00",
-      "fuel_level_after_refuel": 674.4,
+      "last_refuel_timestamp": "2025-12-12 00:00:00",
+      "fuel_level_after_refuel": 642.1,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 6.57,
-      "dynamic_cph_trend": 6.73,
+      "actual_cph_last_run": 6.82,
+      "dynamic_cph_trend": 6.37,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1499.0,
-        "fill_volume_l": 1000.0
+        "estimated_max_service_time_sec": 1199.0,
+        "fill_volume_l": 500.0
       },
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 1000.0,
-          "fuel_before": 202.3,
-          "fuel_after": 674.4
+          "capacity_liters": 500.0,
+          "fuel_before": 192.6,
+          "fuel_after": 642.1
         }
       ]
     },
     {
       "site_id": "SITE-0063",
-      "data_flags": [],
-      "region": "Central District",
-      "lat": -1.978098,
-      "lon": 18.165917,
-      "total_capacity_liters": 500.0,
-      "historical_cph": 4.54,
-      "rated_cph_max": 4.7,
-      "gensets_count": 1,
-      "g1_kva": 20.0,
+      "data_flags": [
+        "cph_exceeds_rated",
+        "fuel_exceeds_capacity"
+      ],
+      "region": "North Province",
+      "lat": 2.446688,
+      "lon": 10.980885,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 3.22,
+      "rated_cph_max": 3.15,
+      "gensets_count": 2,
+      "g1_kva": 30.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-11 00:00:00",
-      "fuel_level_after_refuel": 471.6,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 6.63,
-      "dynamic_cph_trend": 6.09,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
+      "last_refuel_timestamp": "2025-12-31 00:00:00",
+      "fuel_level_after_refuel": 1250.7,
+      "current_fuel_estimate": 1166.0,
+      "actual_cph_last_run": 3.72,
+      "dynamic_cph_trend": 3.53,
+      "tte_hours": 330.3,
+      "tte_deadline_sec": 1189080,
+      "solver_priority": "nominal",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1199.0,
-        "fill_volume_l": 500.0
+        "estimated_max_service_time_sec": 900.0,
+        "fill_volume_l": 0
       },
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 500.0,
-          "fuel_before": 141.5,
-          "fuel_after": 471.6
+          "capacity_liters": 1000.0,
+          "fuel_before": 375.2,
+          "fuel_after": 1250.7
         }
       ]
     },
     {
       "site_id": "SITE-0064",
-      "data_flags": [],
-      "region": "Central District",
-      "lat": -3.454771,
-      "lon": 18.297691,
-      "total_capacity_liters": 2000.0,
-      "historical_cph": 2.02,
-      "rated_cph_max": 1.85,
-      "gensets_count": 1,
-      "g1_kva": 30.0,
+      "data_flags": [
+        "cph_exceeds_rated"
+      ],
+      "region": "East Province",
+      "lat": 1.463406,
+      "lon": 16.178658,
+      "total_capacity_liters": 1500.0,
+      "historical_cph": 2.49,
+      "rated_cph_max": 2.23,
+      "gensets_count": 2,
+      "g1_kva": 20.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-08 00:00:00",
-      "fuel_level_after_refuel": 777.3,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 2.41,
-      "dynamic_cph_trend": 2.36,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
+      "last_refuel_timestamp": "2025-12-23 00:00:00",
+      "fuel_level_after_refuel": 1133.4,
+      "current_fuel_estimate": 520.0,
+      "actual_cph_last_run": 2.89,
+      "dynamic_cph_trend": 2.84,
+      "tte_hours": 183.1,
+      "tte_deadline_sec": 659160,
+      "solver_priority": "nominal",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 2098.0,
-        "fill_volume_l": 2000.0
+        "estimated_max_service_time_sec": 1487.0,
+        "fill_volume_l": 980.0
       },
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 2000.0,
-          "fuel_before": 233.2,
-          "fuel_after": 777.3
+          "capacity_liters": 1500.0,
+          "fuel_before": 340.0,
+          "fuel_after": 1133.4
         }
       ]
     },
     {
       "site_id": "SITE-0065",
-      "data_flags": [],
-      "region": "Central District",
-      "lat": -1.018604,
-      "lon": 13.796171,
+      "data_flags": [
+        "cph_exceeds_rated"
+      ],
+      "region": "East Province",
+      "lat": 3.304726,
+      "lon": 15.139402,
       "total_capacity_liters": 500.0,
-      "historical_cph": 4.61,
-      "rated_cph_max": 4.19,
-      "gensets_count": 1,
+      "historical_cph": 5.59,
+      "rated_cph_max": 5.39,
+      "gensets_count": 2,
       "g1_kva": 30.0,
       "g2_kva": 0.0,
       "last_refuel_timestamp": "2025-12-08 00:00:00",
-      "fuel_level_after_refuel": 118.1,
+      "fuel_level_after_refuel": 100.4,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 3.26,
-      "dynamic_cph_trend": 3.55,
+      "actual_cph_last_run": 6.29,
+      "dynamic_cph_trend": 5.99,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -2320,28 +2367,30 @@
         {
           "name": "Genset1",
           "capacity_liters": 500.0,
-          "fuel_before": 35.4,
-          "fuel_after": 118.1
+          "fuel_before": 30.1,
+          "fuel_after": 100.4
         }
       ]
     },
     {
       "site_id": "SITE-0066",
-      "data_flags": [],
-      "region": "East Province",
-      "lat": -1.714404,
-      "lon": 12.951084,
+      "data_flags": [
+        "cph_exceeds_rated"
+      ],
+      "region": "Central District",
+      "lat": -1.34225,
+      "lon": 25.813639,
       "total_capacity_liters": 500.0,
-      "historical_cph": 1.73,
-      "rated_cph_max": 1.67,
+      "historical_cph": 3.61,
+      "rated_cph_max": 3.02,
       "gensets_count": 1,
       "g1_kva": 30.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-18 00:00:00",
-      "fuel_level_after_refuel": 393.5,
+      "last_refuel_timestamp": "2025-12-06 00:00:00",
+      "fuel_level_after_refuel": 112.8,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 1.38,
-      "dynamic_cph_trend": 1.29,
+      "actual_cph_last_run": 5.01,
+      "dynamic_cph_trend": 4.97,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -2355,26 +2404,65 @@
         {
           "name": "Genset1",
           "capacity_liters": 500.0,
-          "fuel_before": 118.0,
-          "fuel_after": 393.5
+          "fuel_before": 33.8,
+          "fuel_after": 112.8
         }
       ]
     },
     {
       "site_id": "SITE-0067",
       "data_flags": [
-        "missing_reading"
+        "missing_capacity"
       ],
-      "region": "East Province",
-      "lat": -4.842189,
-      "lon": 15.30735,
-      "total_capacity_liters": 1000.0,
-      "historical_cph": 3.93,
-      "rated_cph_max": 4.71,
+      "region": "South Basin",
+      "lat": 4.431691,
+      "lon": 16.560126,
+      "total_capacity_liters": 0.0,
+      "historical_cph": 4.53,
+      "rated_cph_max": 5.15,
       "gensets_count": 1,
       "g1_kva": 50.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-30 00:00:00",
+      "last_refuel_timestamp": "2025-12-17 00:00:00",
+      "fuel_level_after_refuel": 1233.6,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 4.26,
+      "dynamic_cph_trend": 4.67,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": null,
+        "fill_volume_l": null
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 0.0,
+          "fuel_before": 370.1,
+          "fuel_after": 1233.6
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0068",
+      "data_flags": [
+        "missing_reading",
+        "missing_capacity",
+        "cph_exceeds_rated"
+      ],
+      "region": "South Basin",
+      "lat": -2.652,
+      "lon": 20.750932,
+      "total_capacity_liters": 0.0,
+      "historical_cph": 4.42,
+      "rated_cph_max": 3.79,
+      "gensets_count": 2,
+      "g1_kva": 30.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-11-30 00:00:00",
       "fuel_level_after_refuel": null,
       "current_fuel_estimate": null,
       "actual_cph_last_run": null,
@@ -2391,99 +2479,102 @@
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 1000.0,
+          "capacity_liters": 0.0,
           "fuel_before": null,
           "fuel_after": null
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0068",
-      "data_flags": [],
-      "region": "South Basin",
-      "lat": 1.589031,
-      "lon": 16.032607,
-      "total_capacity_liters": 500.0,
-      "historical_cph": 4.86,
-      "rated_cph_max": 5.05,
-      "gensets_count": 1,
-      "g1_kva": 20.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-25 00:00:00",
-      "fuel_level_after_refuel": 256.6,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 5.43,
-      "dynamic_cph_trend": 4.94,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1199.0,
-        "fill_volume_l": 500.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 500.0,
-          "fuel_before": 77.0,
-          "fuel_after": 256.6
         }
       ]
     },
     {
       "site_id": "SITE-0069",
       "data_flags": [],
-      "region": "South Basin",
-      "lat": 2.121528,
-      "lon": 17.618088,
+      "region": "Central District",
+      "lat": -0.566169,
+      "lon": 29.011103,
       "total_capacity_liters": 2000.0,
-      "historical_cph": 4.59,
-      "rated_cph_max": 4.8,
+      "historical_cph": 4.14,
+      "rated_cph_max": 4.82,
       "gensets_count": 1,
-      "g1_kva": 30.0,
+      "g1_kva": 20.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-26 00:00:00",
-      "fuel_level_after_refuel": 147.0,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 4.25,
-      "dynamic_cph_trend": 4.25,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
+      "last_refuel_timestamp": "2025-12-14 00:00:00",
+      "fuel_level_after_refuel": 1309.8,
+      "current_fuel_estimate": 18.1,
+      "actual_cph_last_run": 3.28,
+      "dynamic_cph_trend": 2.99,
+      "tte_hours": 6.1,
+      "tte_deadline_sec": 21960,
       "solver_priority": "critical",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 2098.0,
-        "fill_volume_l": 2000.0
+        "estimated_max_service_time_sec": 2087.0,
+        "fill_volume_l": 1981.9
       },
       "gensets_detail": [
         {
           "name": "Genset1",
           "capacity_liters": 2000.0,
-          "fuel_before": 44.1,
-          "fuel_after": 147.0
+          "fuel_before": 392.9,
+          "fuel_after": 1309.8
         }
       ]
     },
     {
       "site_id": "SITE-0070",
-      "data_flags": [],
-      "region": "South Basin",
-      "lat": -0.465011,
-      "lon": 18.319793,
-      "total_capacity_liters": 500.0,
-      "historical_cph": 5.07,
-      "rated_cph_max": 4.35,
+      "data_flags": [
+        "missing_capacity",
+        "cph_exceeds_rated"
+      ],
+      "region": "Central District",
+      "lat": -4.786425,
+      "lon": 25.735892,
+      "total_capacity_liters": 0.0,
+      "historical_cph": 1.77,
+      "rated_cph_max": 1.66,
       "gensets_count": 1,
-      "g1_kva": 30.0,
+      "g1_kva": 20.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-11-26 00:00:00",
-      "fuel_level_after_refuel": 438.9,
+      "last_refuel_timestamp": "2025-12-18 00:00:00",
+      "fuel_level_after_refuel": 1423.5,
+      "current_fuel_estimate": 741.4,
+      "actual_cph_last_run": 2.15,
+      "dynamic_cph_trend": 2.03,
+      "tte_hours": 365.2,
+      "tte_deadline_sec": 1314720,
+      "solver_priority": "nominal",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": null,
+        "fill_volume_l": null
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 0.0,
+          "fuel_before": 427.1,
+          "fuel_after": 1423.5
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0071",
+      "data_flags": [],
+      "region": "East Province",
+      "lat": -3.55312,
+      "lon": 12.599843,
+      "total_capacity_liters": 500.0,
+      "historical_cph": 5.23,
+      "rated_cph_max": 5.63,
+      "gensets_count": 1,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-11-23 00:00:00",
+      "fuel_level_after_refuel": 406.5,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 6.02,
-      "dynamic_cph_trend": 6.11,
+      "actual_cph_last_run": 3.38,
+      "dynamic_cph_trend": 3.67,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -2497,601 +2588,175 @@
         {
           "name": "Genset1",
           "capacity_liters": 500.0,
-          "fuel_before": 131.7,
-          "fuel_after": 438.9
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0071",
-      "data_flags": [
-        "missing_capacity"
-      ],
-      "region": "Central District",
-      "lat": 0.864651,
-      "lon": 21.231728,
-      "total_capacity_liters": 1500.0,
-      "historical_cph": 5.79,
-      "rated_cph_max": 6.62,
-      "gensets_count": 1,
-      "g1_kva": 50.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-26 00:00:00",
-      "fuel_level_after_refuel": 136.8,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 4.1,
-      "dynamic_cph_trend": 4.43,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1798.0,
-        "fill_volume_l": 1500.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1500.0,
-          "fuel_before": 41.0,
-          "fuel_after": 136.8
+          "fuel_before": 121.9,
+          "fuel_after": 406.5
         }
       ]
     },
     {
       "site_id": "SITE-0072",
-      "data_flags": [],
-      "region": "Central District",
-      "lat": -1.49886,
-      "lon": 21.12531,
-      "total_capacity_liters": 2000.0,
-      "historical_cph": 5.41,
-      "rated_cph_max": 6.28,
+      "data_flags": [
+        "missing_capacity"
+      ],
+      "region": "North Province",
+      "lat": -0.23754,
+      "lon": 25.560341,
+      "total_capacity_liters": 0.0,
+      "historical_cph": 1.57,
+      "rated_cph_max": 1.88,
       "gensets_count": 1,
       "g1_kva": 30.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-09 00:00:00",
-      "fuel_level_after_refuel": 1200.8,
+      "last_refuel_timestamp": "2025-12-05 00:00:00",
+      "fuel_level_after_refuel": 323.8,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 4.24,
-      "dynamic_cph_trend": 4.18,
+      "actual_cph_last_run": 1.68,
+      "dynamic_cph_trend": 1.68,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 2098.0,
-        "fill_volume_l": 2000.0
+        "estimated_max_service_time_sec": null,
+        "fill_volume_l": null
       },
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 2000.0,
-          "fuel_before": 360.2,
-          "fuel_after": 1200.8
+          "capacity_liters": 0.0,
+          "fuel_before": 97.1,
+          "fuel_after": 323.8
         }
       ]
     },
     {
       "site_id": "SITE-0073",
       "data_flags": [
-        "cph_exceeds_rated"
+        "missing_capacity"
       ],
-      "region": "South Basin",
-      "lat": 0.663211,
-      "lon": 18.015687,
-      "total_capacity_liters": 500.0,
-      "historical_cph": 4.24,
-      "rated_cph_max": 4.79,
-      "gensets_count": 1,
-      "g1_kva": 50.0,
+      "region": "West Highlands",
+      "lat": -3.920382,
+      "lon": 24.248026,
+      "total_capacity_liters": 0.0,
+      "historical_cph": 4.77,
+      "rated_cph_max": 5.98,
+      "gensets_count": 2,
+      "g1_kva": 20.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-14 00:00:00",
-      "fuel_level_after_refuel": 14.5,
+      "last_refuel_timestamp": "2025-12-01 00:00:00",
+      "fuel_level_after_refuel": 150.8,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 5.18,
-      "dynamic_cph_trend": 5.05,
+      "actual_cph_last_run": 6.66,
+      "dynamic_cph_trend": 6.17,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1199.0,
-        "fill_volume_l": 500.0
+        "estimated_max_service_time_sec": null,
+        "fill_volume_l": null
       },
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 500.0,
-          "fuel_before": 4.3,
-          "fuel_after": 14.5
+          "capacity_liters": 0.0,
+          "fuel_before": 45.2,
+          "fuel_after": 150.8
         }
       ]
     },
     {
       "site_id": "SITE-0074",
-      "data_flags": [],
-      "region": "North Province",
-      "lat": -3.444201,
-      "lon": 25.088718,
-      "total_capacity_liters": 500.0,
-      "historical_cph": 4.86,
-      "rated_cph_max": 4.41,
+      "data_flags": [
+        "cph_exceeds_rated"
+      ],
+      "region": "Central District",
+      "lat": -0.698007,
+      "lon": 25.861922,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 1.8,
+      "rated_cph_max": 1.69,
       "gensets_count": 1,
       "g1_kva": 50.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-08 00:00:00",
-      "fuel_level_after_refuel": 170.4,
+      "last_refuel_timestamp": "2025-11-28 00:00:00",
+      "fuel_level_after_refuel": 548.4,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 4.09,
-      "dynamic_cph_trend": 4.46,
+      "actual_cph_last_run": 1.68,
+      "dynamic_cph_trend": 1.63,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1199.0,
-        "fill_volume_l": 500.0
+        "estimated_max_service_time_sec": 1499.0,
+        "fill_volume_l": 1000.0
       },
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 500.0,
-          "fuel_before": 51.1,
-          "fuel_after": 170.4
+          "capacity_liters": 1000.0,
+          "fuel_before": 164.5,
+          "fuel_after": 548.4
         }
       ]
     },
     {
       "site_id": "SITE-0075",
-      "data_flags": [
-        "missing_capacity"
-      ],
-      "region": "South Basin",
-      "lat": -1.915806,
-      "lon": 14.410369,
-      "total_capacity_liters": 2000.0,
-      "historical_cph": 3.69,
-      "rated_cph_max": 3.77,
-      "gensets_count": 1,
+      "data_flags": [],
+      "region": "West Highlands",
+      "lat": -1.25699,
+      "lon": 13.052778,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 3.44,
+      "rated_cph_max": 4.28,
+      "gensets_count": 2,
       "g1_kva": 20.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-24 00:00:00",
-      "fuel_level_after_refuel": 1509.9,
-      "current_fuel_estimate": 843.7,
-      "actual_cph_last_run": 3.26,
-      "dynamic_cph_trend": 3.47,
-      "tte_hours": 243.1,
-      "tte_deadline_sec": 875160,
-      "solver_priority": "nominal",
+      "last_refuel_timestamp": "2025-12-11 00:00:00",
+      "fuel_level_after_refuel": 827.4,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 3.16,
+      "dynamic_cph_trend": 3.44,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1592.0,
-        "fill_volume_l": 1156.3
+        "estimated_max_service_time_sec": 1499.0,
+        "fill_volume_l": 1000.0
       },
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 2000.0,
-          "fuel_before": 453.0,
-          "fuel_after": 1509.9
+          "capacity_liters": 1000.0,
+          "fuel_before": 248.2,
+          "fuel_after": 827.4
         }
       ]
     },
     {
       "site_id": "SITE-0076",
       "data_flags": [
-        "missing_reading"
+        "fuel_exceeds_capacity"
       ],
-      "region": "East Province",
-      "lat": 0.002623,
-      "lon": 26.667084,
-      "total_capacity_liters": 1000.0,
-      "historical_cph": 4.94,
-      "rated_cph_max": 4.67,
-      "gensets_count": 1,
-      "g1_kva": 20.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-11-30 00:00:00",
-      "fuel_level_after_refuel": null,
-      "current_fuel_estimate": null,
-      "actual_cph_last_run": null,
-      "dynamic_cph_trend": null,
-      "tte_hours": null,
-      "tte_deadline_sec": null,
-      "solver_priority": null,
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": null,
-        "fill_volume_l": null
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1000.0,
-          "fuel_before": null,
-          "fuel_after": null
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0077",
-      "data_flags": [
-        "missing_reading"
-      ],
-      "region": "South Basin",
-      "lat": -3.848266,
-      "lon": 10.417131,
-      "total_capacity_liters": 500.0,
-      "historical_cph": 3.46,
-      "rated_cph_max": 3.56,
-      "gensets_count": 1,
-      "g1_kva": 20.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-11 00:00:00",
-      "fuel_level_after_refuel": null,
-      "current_fuel_estimate": null,
-      "actual_cph_last_run": null,
-      "dynamic_cph_trend": null,
-      "tte_hours": null,
-      "tte_deadline_sec": null,
-      "solver_priority": null,
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": null,
-        "fill_volume_l": null
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 500.0,
-          "fuel_before": null,
-          "fuel_after": null
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0078",
-      "data_flags": [
-        "missing_reading"
-      ],
-      "region": "West Highlands",
-      "lat": -1.897254,
-      "lon": 16.790266,
-      "total_capacity_liters": 2000.0,
-      "historical_cph": 5.24,
-      "rated_cph_max": 6.6,
-      "gensets_count": 1,
-      "g1_kva": 20.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-25 00:00:00",
-      "fuel_level_after_refuel": null,
-      "current_fuel_estimate": null,
-      "actual_cph_last_run": null,
-      "dynamic_cph_trend": null,
-      "tte_hours": null,
-      "tte_deadline_sec": null,
-      "solver_priority": null,
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": null,
-        "fill_volume_l": null
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 2000.0,
-          "fuel_before": null,
-          "fuel_after": null
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0079",
-      "data_flags": [],
       "region": "North Province",
-      "lat": 1.55509,
-      "lon": 13.542923,
+      "lat": 4.411299,
+      "lon": 18.458737,
       "total_capacity_liters": 500.0,
-      "historical_cph": 3.89,
-      "rated_cph_max": 3.49,
-      "gensets_count": 2,
-      "g1_kva": 30.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-22 00:00:00",
-      "fuel_level_after_refuel": 175.5,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 3.54,
-      "dynamic_cph_trend": 3.37,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1199.0,
-        "fill_volume_l": 500.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 500.0,
-          "fuel_before": 52.6,
-          "fuel_after": 175.5
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0080",
-      "data_flags": [],
-      "region": "West Highlands",
-      "lat": -1.971796,
-      "lon": 15.493473,
-      "total_capacity_liters": 2000.0,
-      "historical_cph": 4.57,
-      "rated_cph_max": 5.67,
+      "historical_cph": 3.44,
+      "rated_cph_max": 4.03,
       "gensets_count": 1,
       "g1_kva": 30.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-11 00:00:00",
-      "fuel_level_after_refuel": 1973.1,
+      "last_refuel_timestamp": "2025-12-24 00:00:00",
+      "fuel_level_after_refuel": 643.7,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 5.97,
-      "dynamic_cph_trend": 5.96,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 2098.0,
-        "fill_volume_l": 2000.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 2000.0,
-          "fuel_before": 591.9,
-          "fuel_after": 1973.1
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0081",
-      "data_flags": [],
-      "region": "Central District",
-      "lat": 3.958768,
-      "lon": 18.994674,
-      "total_capacity_liters": 2000.0,
-      "historical_cph": 3.53,
-      "rated_cph_max": 2.92,
-      "gensets_count": 1,
-      "g1_kva": 30.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-26 00:00:00",
-      "fuel_level_after_refuel": 153.5,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 4.07,
-      "dynamic_cph_trend": 3.99,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 2098.0,
-        "fill_volume_l": 2000.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 2000.0,
-          "fuel_before": 46.0,
-          "fuel_after": 153.5
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0082",
-      "data_flags": [],
-      "region": "West Highlands",
-      "lat": 0.22748,
-      "lon": 13.174924,
-      "total_capacity_liters": 1000.0,
-      "historical_cph": 5.81,
-      "rated_cph_max": 5.96,
-      "gensets_count": 1,
-      "g1_kva": 30.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-26 00:00:00",
-      "fuel_level_after_refuel": 837.4,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 5.98,
-      "dynamic_cph_trend": 6.12,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1499.0,
-        "fill_volume_l": 1000.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1000.0,
-          "fuel_before": 251.2,
-          "fuel_after": 837.4
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0083",
-      "data_flags": [
-        "missing_reading"
-      ],
-      "region": "Central District",
-      "lat": 4.6441,
-      "lon": 22.054016,
-      "total_capacity_liters": 500.0,
-      "historical_cph": 5.05,
-      "rated_cph_max": 5.67,
-      "gensets_count": 1,
-      "g1_kva": 30.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-25 00:00:00",
-      "fuel_level_after_refuel": null,
-      "current_fuel_estimate": null,
-      "actual_cph_last_run": null,
-      "dynamic_cph_trend": null,
-      "tte_hours": null,
-      "tte_deadline_sec": null,
-      "solver_priority": null,
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": null,
-        "fill_volume_l": null
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 500.0,
-          "fuel_before": null,
-          "fuel_after": null
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0084",
-      "data_flags": [],
-      "region": "North Province",
-      "lat": 3.131848,
-      "lon": 23.402328,
-      "total_capacity_liters": 1000.0,
-      "historical_cph": 5.63,
-      "rated_cph_max": 5.38,
-      "gensets_count": 1,
-      "g1_kva": 50.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-23 00:00:00",
-      "fuel_level_after_refuel": 662.1,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 6.5,
-      "dynamic_cph_trend": 6.29,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1499.0,
-        "fill_volume_l": 1000.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1000.0,
-          "fuel_before": 198.6,
-          "fuel_after": 662.1
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0085",
-      "data_flags": [],
-      "region": "West Highlands",
-      "lat": 0.076897,
-      "lon": 20.795415,
-      "total_capacity_liters": 1500.0,
-      "historical_cph": 1.58,
-      "rated_cph_max": 1.51,
-      "gensets_count": 1,
-      "g1_kva": 50.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-11-30 00:00:00",
-      "fuel_level_after_refuel": 512.6,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 1.28,
-      "dynamic_cph_trend": 1.32,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1798.0,
-        "fill_volume_l": 1500.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1500.0,
-          "fuel_before": 153.8,
-          "fuel_after": 512.6
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0086",
-      "data_flags": [],
-      "region": "West Highlands",
-      "lat": -2.624698,
-      "lon": 18.883974,
-      "total_capacity_liters": 1000.0,
-      "historical_cph": 4.19,
-      "rated_cph_max": 3.68,
-      "gensets_count": 1,
-      "g1_kva": 50.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-11-22 00:00:00",
-      "fuel_level_after_refuel": 692.8,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 5.61,
-      "dynamic_cph_trend": 5.31,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1499.0,
-        "fill_volume_l": 1000.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1000.0,
-          "fuel_before": 207.8,
-          "fuel_after": 692.8
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0087",
-      "data_flags": [],
-      "region": "East Province",
-      "lat": 0.029067,
-      "lon": 18.373217,
-      "total_capacity_liters": 1000.0,
-      "historical_cph": 2.89,
-      "rated_cph_max": 3.48,
-      "gensets_count": 1,
-      "g1_kva": 20.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-08 00:00:00",
-      "fuel_level_after_refuel": 835.1,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 3.6,
+      "actual_cph_last_run": 3.47,
       "dynamic_cph_trend": 3.4,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
@@ -3099,6 +2764,118 @@
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1199.0,
+        "fill_volume_l": 500.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 500.0,
+          "fuel_before": 193.1,
+          "fuel_after": 643.7
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0077",
+      "data_flags": [
+        "cph_exceeds_rated",
+        "fuel_exceeds_capacity"
+      ],
+      "region": "Central District",
+      "lat": 3.451552,
+      "lon": 29.490932,
+      "total_capacity_liters": 500.0,
+      "historical_cph": 4.1,
+      "rated_cph_max": 3.72,
+      "gensets_count": 1,
+      "g1_kva": 50.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-14 00:00:00",
+      "fuel_level_after_refuel": 627.6,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 4.91,
+      "dynamic_cph_trend": 4.52,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1199.0,
+        "fill_volume_l": 500.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 500.0,
+          "fuel_before": 188.3,
+          "fuel_after": 627.6
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0078",
+      "data_flags": [
+        "fuel_exceeds_capacity"
+      ],
+      "region": "Central District",
+      "lat": 4.718103,
+      "lon": 11.835154,
+      "total_capacity_liters": 500.0,
+      "historical_cph": 2.31,
+      "rated_cph_max": 2.66,
+      "gensets_count": 1,
+      "g1_kva": 30.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-06 00:00:00",
+      "fuel_level_after_refuel": 631.1,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 1.7,
+      "dynamic_cph_trend": 1.73,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1199.0,
+        "fill_volume_l": 500.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 500.0,
+          "fuel_before": 189.3,
+          "fuel_after": 631.1
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0079",
+      "data_flags": [
+        "fuel_exceeds_capacity"
+      ],
+      "region": "Central District",
+      "lat": -0.56887,
+      "lon": 18.480295,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 3.17,
+      "rated_cph_max": 3.68,
+      "gensets_count": 2,
+      "g1_kva": 30.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-11-22 00:00:00",
+      "fuel_level_after_refuel": 1025.3,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 2.22,
+      "dynamic_cph_trend": 2.33,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
         "estimated_max_service_time_sec": 1499.0,
         "fill_volume_l": 1000.0
       },
@@ -3106,28 +2883,65 @@
         {
           "name": "Genset1",
           "capacity_liters": 1000.0,
-          "fuel_before": 250.5,
-          "fuel_after": 835.1
+          "fuel_before": 307.6,
+          "fuel_after": 1025.3
         }
       ]
     },
     {
-      "site_id": "SITE-0088",
+      "site_id": "SITE-0080",
+      "data_flags": [
+        "cph_exceeds_rated"
+      ],
+      "region": "West Highlands",
+      "lat": -4.923129,
+      "lon": 16.028387,
+      "total_capacity_liters": 500.0,
+      "historical_cph": 3.05,
+      "rated_cph_max": 2.61,
+      "gensets_count": 1,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-17 00:00:00",
+      "fuel_level_after_refuel": 296.6,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 3.14,
+      "dynamic_cph_trend": 2.98,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1199.0,
+        "fill_volume_l": 500.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 500.0,
+          "fuel_before": 89.0,
+          "fuel_after": 296.6
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0081",
       "data_flags": [],
-      "region": "East Province",
-      "lat": -3.526513,
-      "lon": 18.749451,
+      "region": "Central District",
+      "lat": -4.279245,
+      "lon": 27.235287,
       "total_capacity_liters": 1500.0,
-      "historical_cph": 1.73,
-      "rated_cph_max": 1.8,
+      "historical_cph": 2.04,
+      "rated_cph_max": 2.14,
       "gensets_count": 1,
       "g1_kva": 30.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-11-28 00:00:00",
-      "fuel_level_after_refuel": 1401.4,
+      "last_refuel_timestamp": "2025-11-26 00:00:00",
+      "fuel_level_after_refuel": 193.8,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 2.41,
-      "dynamic_cph_trend": 2.24,
+      "actual_cph_last_run": 2.37,
+      "dynamic_cph_trend": 2.62,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -3141,8 +2955,262 @@
         {
           "name": "Genset1",
           "capacity_liters": 1500.0,
-          "fuel_before": 420.4,
-          "fuel_after": 1401.4
+          "fuel_before": 58.1,
+          "fuel_after": 193.8
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0082",
+      "data_flags": [
+        "fuel_exceeds_capacity"
+      ],
+      "region": "North Province",
+      "lat": -1.381473,
+      "lon": 18.734236,
+      "total_capacity_liters": 1500.0,
+      "historical_cph": 4.09,
+      "rated_cph_max": 4.44,
+      "gensets_count": 1,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-11-22 00:00:00",
+      "fuel_level_after_refuel": 1524.1,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 4.13,
+      "dynamic_cph_trend": 4.18,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1798.0,
+        "fill_volume_l": 1500.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1500.0,
+          "fuel_before": 457.2,
+          "fuel_after": 1524.1
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0083",
+      "data_flags": [
+        "cph_exceeds_rated"
+      ],
+      "region": "South Basin",
+      "lat": 2.762282,
+      "lon": 17.021995,
+      "total_capacity_liters": 500.0,
+      "historical_cph": 3.28,
+      "rated_cph_max": 3.13,
+      "gensets_count": 1,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-24 00:00:00",
+      "fuel_level_after_refuel": 166.5,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 3.23,
+      "dynamic_cph_trend": 3.51,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1199.0,
+        "fill_volume_l": 500.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 500.0,
+          "fuel_before": 49.9,
+          "fuel_after": 166.5
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0084",
+      "data_flags": [
+        "cph_exceeds_rated"
+      ],
+      "region": "Central District",
+      "lat": -0.510947,
+      "lon": 28.483085,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 2.28,
+      "rated_cph_max": 2.0,
+      "gensets_count": 1,
+      "g1_kva": 50.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-02 00:00:00",
+      "fuel_level_after_refuel": 75.4,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 2.7,
+      "dynamic_cph_trend": 2.8,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1499.0,
+        "fill_volume_l": 1000.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1000.0,
+          "fuel_before": 22.6,
+          "fuel_after": 75.4
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0085",
+      "data_flags": [
+        "missing_capacity",
+        "ghost_site"
+      ],
+      "region": "South Basin",
+      "lat": 3.316966,
+      "lon": 11.53462,
+      "total_capacity_liters": 0.0,
+      "historical_cph": 3.61,
+      "rated_cph_max": 4.03,
+      "gensets_count": 1,
+      "g1_kva": 50.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-02 00:00:00",
+      "fuel_level_after_refuel": 295.7,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 3.74,
+      "dynamic_cph_trend": 3.67,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": null,
+        "fill_volume_l": null
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 0.0,
+          "fuel_before": 88.7,
+          "fuel_after": 295.7
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0086",
+      "data_flags": [],
+      "region": "South Basin",
+      "lat": -3.491389,
+      "lon": 11.237474,
+      "total_capacity_liters": 2000.0,
+      "historical_cph": 4.11,
+      "rated_cph_max": 5.25,
+      "gensets_count": 1,
+      "g1_kva": 30.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-19 00:00:00",
+      "fuel_level_after_refuel": 82.0,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 4.17,
+      "dynamic_cph_trend": 3.8,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 2098.0,
+        "fill_volume_l": 2000.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 2000.0,
+          "fuel_before": 24.6,
+          "fuel_after": 82.0
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0087",
+      "data_flags": [],
+      "region": "North Province",
+      "lat": 1.788977,
+      "lon": 11.04731,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 1.68,
+      "rated_cph_max": 1.94,
+      "gensets_count": 1,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-13 00:00:00",
+      "fuel_level_after_refuel": 524.1,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 1.57,
+      "dynamic_cph_trend": 1.63,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1499.0,
+        "fill_volume_l": 1000.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1000.0,
+          "fuel_before": 157.2,
+          "fuel_after": 524.1
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0088",
+      "data_flags": [],
+      "region": "West Highlands",
+      "lat": -1.897683,
+      "lon": 23.121094,
+      "total_capacity_liters": 2000.0,
+      "historical_cph": 2.78,
+      "rated_cph_max": 3.23,
+      "gensets_count": 2,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-11-24 00:00:00",
+      "fuel_level_after_refuel": 1812.7,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 3.3,
+      "dynamic_cph_trend": 3.24,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 2098.0,
+        "fill_volume_l": 2000.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 2000.0,
+          "fuel_before": 543.8,
+          "fuel_after": 1812.7
         }
       ]
     },
@@ -3150,52 +3218,158 @@
       "site_id": "SITE-0089",
       "data_flags": [],
       "region": "North Province",
-      "lat": -3.539507,
-      "lon": 10.766064,
-      "total_capacity_liters": 2000.0,
-      "historical_cph": 1.74,
-      "rated_cph_max": 1.83,
-      "gensets_count": 2,
-      "g1_kva": 50.0,
+      "lat": 0.084885,
+      "lon": 10.364611,
+      "total_capacity_liters": 1500.0,
+      "historical_cph": 4.02,
+      "rated_cph_max": 4.51,
+      "gensets_count": 1,
+      "g1_kva": 20.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-08 00:00:00",
-      "fuel_level_after_refuel": 1989.1,
-      "current_fuel_estimate": 1130.9,
-      "actual_cph_last_run": 1.59,
-      "dynamic_cph_trend": 1.49,
-      "tte_hours": 759.0,
-      "tte_deadline_sec": 2732400,
-      "solver_priority": "nominal",
+      "last_refuel_timestamp": "2025-11-28 00:00:00",
+      "fuel_level_after_refuel": 191.7,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 3.36,
+      "dynamic_cph_trend": 3.08,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1420.0,
-        "fill_volume_l": 869.1
+        "estimated_max_service_time_sec": 1798.0,
+        "fill_volume_l": 1500.0
       },
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 2000.0,
-          "fuel_before": 596.7,
-          "fuel_after": 1989.1
+          "capacity_liters": 1500.0,
+          "fuel_before": 57.5,
+          "fuel_after": 191.7
         }
       ]
     },
     {
       "site_id": "SITE-0090",
-      "data_flags": [
-        "missing_reading"
-      ],
-      "region": "South Basin",
-      "lat": -3.888131,
-      "lon": 15.762032,
+      "data_flags": [],
+      "region": "Central District",
+      "lat": -4.622525,
+      "lon": 16.735287,
       "total_capacity_liters": 2000.0,
-      "historical_cph": 4.27,
-      "rated_cph_max": 5.35,
+      "historical_cph": 2.36,
+      "rated_cph_max": 3.07,
+      "gensets_count": 1,
+      "g1_kva": 50.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-11-27 00:00:00",
+      "fuel_level_after_refuel": 591.6,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 2.96,
+      "dynamic_cph_trend": 3.03,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 2098.0,
+        "fill_volume_l": 2000.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 2000.0,
+          "fuel_before": 177.5,
+          "fuel_after": 591.6
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0091",
+      "data_flags": [],
+      "region": "East Province",
+      "lat": 2.523912,
+      "lon": 25.676007,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 5.24,
+      "rated_cph_max": 6.21,
+      "gensets_count": 1,
+      "g1_kva": 50.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-16 00:00:00",
+      "fuel_level_after_refuel": 165.5,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 6.84,
+      "dynamic_cph_trend": 7.22,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1499.0,
+        "fill_volume_l": 1000.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1000.0,
+          "fuel_before": 49.6,
+          "fuel_after": 165.5
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0092",
+      "data_flags": [],
+      "region": "South Basin",
+      "lat": -3.003023,
+      "lon": 22.093269,
+      "total_capacity_liters": 1000.0,
+      "historical_cph": 3.16,
+      "rated_cph_max": 4.02,
       "gensets_count": 1,
       "g1_kva": 20.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-18 00:00:00",
+      "last_refuel_timestamp": "2025-11-28 00:00:00",
+      "fuel_level_after_refuel": 461.7,
+      "current_fuel_estimate": 0,
+      "actual_cph_last_run": 3.23,
+      "dynamic_cph_trend": 3.14,
+      "tte_hours": 0.0,
+      "tte_deadline_sec": 0,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1499.0,
+        "fill_volume_l": 1000.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 1000.0,
+          "fuel_before": 138.5,
+          "fuel_after": 461.7
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0093",
+      "data_flags": [
+        "missing_reading",
+        "missing_capacity"
+      ],
+      "region": "Central District",
+      "lat": 4.053062,
+      "lon": 12.946973,
+      "total_capacity_liters": 0.0,
+      "historical_cph": 4.7,
+      "rated_cph_max": 4.97,
+      "gensets_count": 2,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-21 00:00:00",
       "fuel_level_after_refuel": null,
       "current_fuel_estimate": null,
       "actual_cph_last_run": null,
@@ -3212,32 +3386,104 @@
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 2000.0,
+          "capacity_liters": 0.0,
           "fuel_before": null,
           "fuel_after": null
         }
       ]
     },
     {
-      "site_id": "SITE-0091",
+      "site_id": "SITE-0094",
       "data_flags": [
-        "missing_capacity",
+        "ghost_site"
+      ],
+      "region": "East Province",
+      "lat": 4.308259,
+      "lon": 26.783526,
+      "total_capacity_liters": 2000.0,
+      "historical_cph": 5.48,
+      "rated_cph_max": 6.93,
+      "gensets_count": 1,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-26 00:00:00",
+      "fuel_level_after_refuel": 792.9,
+      "current_fuel_estimate": 34.0,
+      "actual_cph_last_run": 4.89,
+      "dynamic_cph_trend": 5.27,
+      "tte_hours": 6.5,
+      "tte_deadline_sec": 23400,
+      "solver_priority": "critical",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 2077.0,
+        "fill_volume_l": 1966.0
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 2000.0,
+          "fuel_before": 237.9,
+          "fuel_after": 792.9
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0095",
+      "data_flags": [
+        "cph_exceeds_rated",
         "fuel_exceeds_capacity"
       ],
+      "region": "Central District",
+      "lat": 0.277715,
+      "lon": 12.223737,
+      "total_capacity_liters": 2000.0,
+      "historical_cph": 4.63,
+      "rated_cph_max": 4.03,
+      "gensets_count": 1,
+      "g1_kva": 20.0,
+      "g2_kva": 0.0,
+      "last_refuel_timestamp": "2025-12-22 00:00:00",
+      "fuel_level_after_refuel": 2066.0,
+      "current_fuel_estimate": 861.2,
+      "actual_cph_last_run": 4.82,
+      "dynamic_cph_trend": 5.02,
+      "tte_hours": 171.6,
+      "tte_deadline_sec": 617760,
+      "solver_priority": "nominal",
+      "service_parameters": {
+        "base_setup_sec": 900,
+        "pump_rate_lps": 1.67,
+        "estimated_max_service_time_sec": 1582.0,
+        "fill_volume_l": 1138.8
+      },
+      "gensets_detail": [
+        {
+          "name": "Genset1",
+          "capacity_liters": 2000.0,
+          "fuel_before": 619.8,
+          "fuel_after": 2066.0
+        }
+      ]
+    },
+    {
+      "site_id": "SITE-0096",
+      "data_flags": [],
       "region": "North Province",
-      "lat": -0.707611,
-      "lon": 22.296192,
+      "lat": 2.185443,
+      "lon": 15.82544,
       "total_capacity_liters": 1000.0,
       "historical_cph": 3.39,
       "rated_cph_max": 4.06,
       "gensets_count": 1,
       "g1_kva": 50.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-11-30 00:00:00",
+      "last_refuel_timestamp": "2025-12-30 00:00:00",
       "fuel_level_after_refuel": 110.9,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 3.73,
-      "dynamic_cph_trend": 3.79,
+      "actual_cph_last_run": 3.76,
+      "dynamic_cph_trend": 3.87,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -3257,133 +3503,22 @@
       ]
     },
     {
-      "site_id": "SITE-0092",
-      "data_flags": [
-        "ghost_site"
-      ],
-      "region": "North Province",
-      "lat": 2.473166,
-      "lon": 17.141878,
-      "total_capacity_liters": 1500.0,
-      "historical_cph": 1.8,
-      "rated_cph_max": 1.91,
-      "gensets_count": 1,
-      "g1_kva": 30.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-11-26 00:00:00",
-      "fuel_level_after_refuel": 1482.5,
-      "current_fuel_estimate": 367.9,
-      "actual_cph_last_run": 1.22,
-      "dynamic_cph_trend": 1.29,
-      "tte_hours": 285.2,
-      "tte_deadline_sec": 1026720,
-      "solver_priority": "nominal",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1578.0,
-        "fill_volume_l": 1132.1
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1500.0,
-          "fuel_before": 444.8,
-          "fuel_after": 1482.5
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0093",
+      "site_id": "SITE-0097",
       "data_flags": [],
-      "region": "North Province",
-      "lat": 4.436052,
-      "lon": 10.739676,
-      "total_capacity_liters": 1500.0,
-      "historical_cph": 2.1,
-      "rated_cph_max": 2.05,
-      "gensets_count": 1,
-      "g1_kva": 20.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-02 00:00:00",
-      "fuel_level_after_refuel": 964.2,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 3.08,
-      "dynamic_cph_trend": 2.91,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1798.0,
-        "fill_volume_l": 1500.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1500.0,
-          "fuel_before": 289.3,
-          "fuel_after": 964.2
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0094",
-      "data_flags": [
-        "fuel_exceeds_capacity"
-      ],
-      "region": "North Province",
-      "lat": 1.557314,
-      "lon": 15.464332,
-      "total_capacity_liters": 1500.0,
-      "historical_cph": 5.7,
-      "rated_cph_max": 6.03,
+      "region": "West Highlands",
+      "lat": -0.298649,
+      "lon": 22.713416,
+      "total_capacity_liters": 2000.0,
+      "historical_cph": 2.34,
+      "rated_cph_max": 2.65,
       "gensets_count": 1,
       "g1_kva": 30.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-15 00:00:00",
-      "fuel_level_after_refuel": 814.5,
+      "last_refuel_timestamp": "2025-11-29 00:00:00",
+      "fuel_level_after_refuel": 721.2,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 4.46,
-      "dynamic_cph_trend": 4.14,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1798.0,
-        "fill_volume_l": 1500.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1500.0,
-          "fuel_before": 244.3,
-          "fuel_after": 814.5
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0095",
-      "data_flags": [
-        "missing_capacity"
-      ],
-      "region": "South Basin",
-      "lat": -3.195435,
-      "lon": 15.875328,
-      "total_capacity_liters": 2000.0,
-      "historical_cph": 3.03,
-      "rated_cph_max": 2.71,
-      "gensets_count": 1,
-      "g1_kva": 20.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-11-28 00:00:00",
-      "fuel_level_after_refuel": 734.7,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 2.6,
-      "dynamic_cph_trend": 2.69,
+      "actual_cph_last_run": 2.68,
+      "dynamic_cph_trend": 2.55,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -3397,170 +3532,100 @@
         {
           "name": "Genset1",
           "capacity_liters": 2000.0,
-          "fuel_before": 220.4,
-          "fuel_after": 734.7
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0096",
-      "data_flags": [],
-      "region": "Central District",
-      "lat": 4.800273,
-      "lon": 28.958088,
-      "total_capacity_liters": 1500.0,
-      "historical_cph": 3.51,
-      "rated_cph_max": 4.07,
-      "gensets_count": 1,
-      "g1_kva": 50.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-03 00:00:00",
-      "fuel_level_after_refuel": 665.9,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 2.63,
-      "dynamic_cph_trend": 2.56,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1798.0,
-        "fill_volume_l": 1500.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1500.0,
-          "fuel_before": 199.8,
-          "fuel_after": 665.9
-        }
-      ]
-    },
-    {
-      "site_id": "SITE-0097",
-      "data_flags": [],
-      "region": "Central District",
-      "lat": -4.676147,
-      "lon": 13.068763,
-      "total_capacity_liters": 1000.0,
-      "historical_cph": 5.79,
-      "rated_cph_max": 5.05,
-      "gensets_count": 2,
-      "g1_kva": 30.0,
-      "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-29 00:00:00",
-      "fuel_level_after_refuel": 781.3,
-      "current_fuel_estimate": 453.0,
-      "actual_cph_last_run": 4.44,
-      "dynamic_cph_trend": 4.56,
-      "tte_hours": 99.3,
-      "tte_deadline_sec": 357480,
-      "solver_priority": "nominal",
-      "service_parameters": {
-        "base_setup_sec": 900,
-        "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1228.0,
-        "fill_volume_l": 547.0
-      },
-      "gensets_detail": [
-        {
-          "name": "Genset1",
-          "capacity_liters": 1000.0,
-          "fuel_before": 234.4,
-          "fuel_after": 781.3
+          "fuel_before": 216.4,
+          "fuel_after": 721.2
         }
       ]
     },
     {
       "site_id": "SITE-0098",
-      "data_flags": [
-        "fuel_exceeds_capacity"
-      ],
-      "region": "North Province",
-      "lat": 2.749645,
-      "lon": 24.080756,
-      "total_capacity_liters": 1000.0,
-      "historical_cph": 3.88,
-      "rated_cph_max": 3.88,
-      "gensets_count": 1,
+      "data_flags": [],
+      "region": "Central District",
+      "lat": 1.427956,
+      "lon": 26.607673,
+      "total_capacity_liters": 500.0,
+      "historical_cph": 3.05,
+      "rated_cph_max": 3.56,
+      "gensets_count": 2,
       "g1_kva": 50.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-24 00:00:00",
-      "fuel_level_after_refuel": 249.6,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 2.67,
-      "dynamic_cph_trend": 2.79,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
+      "last_refuel_timestamp": "2025-12-29 00:00:00",
+      "fuel_level_after_refuel": 385.8,
+      "current_fuel_estimate": 177.7,
+      "actual_cph_last_run": 2.88,
+      "dynamic_cph_trend": 2.89,
+      "tte_hours": 61.5,
+      "tte_deadline_sec": 221400,
+      "solver_priority": "planned",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1499.0,
-        "fill_volume_l": 1000.0
+        "estimated_max_service_time_sec": 1093.0,
+        "fill_volume_l": 322.3
       },
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 1000.0,
-          "fuel_before": 74.9,
-          "fuel_after": 249.6
+          "capacity_liters": 500.0,
+          "fuel_before": 115.7,
+          "fuel_after": 385.8
         }
       ]
     },
     {
       "site_id": "SITE-0099",
-      "data_flags": [],
-      "region": "South Basin",
-      "lat": 2.095405,
-      "lon": 20.999943,
-      "total_capacity_liters": 1000.0,
-      "historical_cph": 2.05,
-      "rated_cph_max": 2.51,
+      "data_flags": [
+        "missing_capacity"
+      ],
+      "region": "East Province",
+      "lat": 0.430307,
+      "lon": 15.066275,
+      "total_capacity_liters": 0.0,
+      "historical_cph": 1.78,
+      "rated_cph_max": 2.11,
       "gensets_count": 1,
       "g1_kva": 30.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-12-03 00:00:00",
-      "fuel_level_after_refuel": 898.7,
-      "current_fuel_estimate": 0,
-      "actual_cph_last_run": 3.07,
-      "dynamic_cph_trend": 2.87,
-      "tte_hours": 0.0,
-      "tte_deadline_sec": 0,
-      "solver_priority": "critical",
+      "last_refuel_timestamp": "2025-12-12 00:00:00",
+      "fuel_level_after_refuel": 1067.8,
+      "current_fuel_estimate": 160.6,
+      "actual_cph_last_run": 1.84,
+      "dynamic_cph_trend": 1.89,
+      "tte_hours": 85.0,
+      "tte_deadline_sec": 306000,
+      "solver_priority": "nominal",
       "service_parameters": {
         "base_setup_sec": 900,
         "pump_rate_lps": 1.67,
-        "estimated_max_service_time_sec": 1499.0,
-        "fill_volume_l": 1000.0
+        "estimated_max_service_time_sec": null,
+        "fill_volume_l": null
       },
       "gensets_detail": [
         {
           "name": "Genset1",
-          "capacity_liters": 1000.0,
-          "fuel_before": 269.6,
-          "fuel_after": 898.7
+          "capacity_liters": 0.0,
+          "fuel_before": 320.3,
+          "fuel_after": 1067.8
         }
       ]
     },
     {
       "site_id": "SITE-0100",
       "data_flags": [],
-      "region": "East Province",
-      "lat": 1.119484,
-      "lon": 11.72431,
+      "region": "North Province",
+      "lat": -0.024766,
+      "lon": 28.486209,
       "total_capacity_liters": 1500.0,
-      "historical_cph": 3.79,
-      "rated_cph_max": 3.26,
+      "historical_cph": 2.73,
+      "rated_cph_max": 3.28,
       "gensets_count": 1,
-      "g1_kva": 30.0,
+      "g1_kva": 20.0,
       "g2_kva": 0.0,
-      "last_refuel_timestamp": "2025-11-30 00:00:00",
-      "fuel_level_after_refuel": 208.3,
+      "last_refuel_timestamp": "2025-12-10 00:00:00",
+      "fuel_level_after_refuel": 600.0,
       "current_fuel_estimate": 0,
-      "actual_cph_last_run": 2.99,
-      "dynamic_cph_trend": 2.72,
+      "actual_cph_last_run": 3.94,
+      "dynamic_cph_trend": 3.77,
       "tte_hours": 0.0,
       "tte_deadline_sec": 0,
       "solver_priority": "critical",
@@ -3574,8 +3639,8 @@
         {
           "name": "Genset1",
           "capacity_liters": 1500.0,
-          "fuel_before": 62.5,
-          "fuel_after": 208.3
+          "fuel_before": 180.0,
+          "fuel_after": 600.0
         }
       ]
     }
@@ -3586,56 +3651,93 @@
       "missing_cph_active": [],
       "missing_cph_orphan": [],
       "cph_exceeds_rated": [
+        "SITE-0001",
+        "SITE-0003",
+        "SITE-0005",
+        "SITE-0007",
+        "SITE-0014",
+        "SITE-0020",
+        "SITE-0023",
+        "SITE-0031",
+        "SITE-0033",
+        "SITE-0034",
+        "SITE-0038",
+        "SITE-0040",
+        "SITE-0042",
+        "SITE-0043",
+        "SITE-0044",
+        "SITE-0045",
+        "SITE-0046",
         "SITE-0047",
-        "SITE-0073"
+        "SITE-0051",
+        "SITE-0054",
+        "SITE-0055",
+        "SITE-0057",
+        "SITE-0063",
+        "SITE-0064",
+        "SITE-0065",
+        "SITE-0066",
+        "SITE-0068",
+        "SITE-0070",
+        "SITE-0074",
+        "SITE-0077",
+        "SITE-0080",
+        "SITE-0083",
+        "SITE-0084",
+        "SITE-0095"
       ]
     },
     "dynamic_data_issues": {
       "sites_missing_capacity": [
-        "SITE-0023",
-        "SITE-0027",
-        "SITE-0034",
-        "SITE-0038",
-        "SITE-0071",
-        "SITE-0075",
-        "SITE-0091",
-        "SITE-0095"
+        "SITE-0001",
+        "SITE-0003",
+        "SITE-0007",
+        "SITE-0049",
+        "SITE-0052",
+        "SITE-0053",
+        "SITE-0061",
+        "SITE-0067",
+        "SITE-0068",
+        "SITE-0070",
+        "SITE-0072",
+        "SITE-0073",
+        "SITE-0085",
+        "SITE-0093",
+        "SITE-0099"
       ],
       "sites_missing_reading": [
         "SITE-0001",
         "SITE-0007",
-        "SITE-0012",
-        "SITE-0018",
+        "SITE-0008",
+        "SITE-0010",
+        "SITE-0011",
+        "SITE-0013",
         "SITE-0019",
-        "SITE-0028",
-        "SITE-0031",
-        "SITE-0037",
-        "SITE-0042",
-        "SITE-0045",
-        "SITE-0056",
-        "SITE-0067",
-        "SITE-0076",
-        "SITE-0077",
-        "SITE-0078",
-        "SITE-0083",
-        "SITE-0090"
+        "SITE-0023",
+        "SITE-0026",
+        "SITE-0027",
+        "SITE-0033",
+        "SITE-0054",
+        "SITE-0060",
+        "SITE-0068",
+        "SITE-0093"
       ],
       "sites_missing_coordinates": [],
       "sites_fuel_exceeds_capacity": [
-        "SITE-0019",
-        "SITE-0030",
-        "SITE-0031",
-        "SITE-0034",
-        "SITE-0043",
+        "SITE-0018",
+        "SITE-0022",
+        "SITE-0028",
         "SITE-0045",
         "SITE-0046",
-        "SITE-0048",
         "SITE-0050",
-        "SITE-0056",
         "SITE-0062",
-        "SITE-0091",
-        "SITE-0094",
-        "SITE-0098"
+        "SITE-0063",
+        "SITE-0076",
+        "SITE-0077",
+        "SITE-0078",
+        "SITE-0079",
+        "SITE-0082",
+        "SITE-0095"
       ],
       "sites_actual_cph_efficiency_warning": [],
       "sites_dynamic_cph_efficiency_warning": [],
@@ -3647,8 +3749,9 @@
     },
     "register_data_issues": {
       "ghost_sites": [
-        "SITE-0019",
-        "SITE-0092"
+        "SITE-0059",
+        "SITE-0085",
+        "SITE-0094"
       ],
       "region_names_normalized": {
         "North Province": [
@@ -3674,45 +3777,45 @@
       "regional_consumption_calculated": {
         "2025-11": {
           "North Province": {
-            "consumption_l": 449.6,
+            "consumption_l": 424.4,
             "sites_counted": 17
           },
           "East Province": {
-            "consumption_l": 182.2,
+            "consumption_l": 1836.5,
             "sites_counted": 18
           },
           "Central District": {
-            "consumption_l": 135.9,
-            "sites_counted": 23
+            "consumption_l": 1036.8,
+            "sites_counted": 26
           },
           "South Basin": {
-            "consumption_l": 941.5,
-            "sites_counted": 28
+            "consumption_l": 322.6,
+            "sites_counted": 25
           },
           "West Highlands": {
-            "consumption_l": 213.0,
+            "consumption_l": 130.9,
             "sites_counted": 14
           }
         },
         "2025-12": {
           "North Province": {
-            "consumption_l": 449.6,
+            "consumption_l": 424.4,
             "sites_counted": 17
           },
           "East Province": {
-            "consumption_l": 182.2,
+            "consumption_l": 1836.5,
             "sites_counted": 18
           },
           "Central District": {
-            "consumption_l": 135.9,
-            "sites_counted": 23
+            "consumption_l": 1036.8,
+            "sites_counted": 26
           },
           "South Basin": {
-            "consumption_l": 941.5,
-            "sites_counted": 28
+            "consumption_l": 322.6,
+            "sites_counted": 25
           },
           "West Highlands": {
-            "consumption_l": 213.0,
+            "consumption_l": 130.9,
             "sites_counted": 14
           }
         }
@@ -3720,261 +3823,250 @@
       "regional_accounting_summary": {
         "2025-11": {
           "North Province": {
-            "fuel_consumption_qty_l": 495.3,
-            "fuel_consumption_cost_usd": 743.0,
-            "fuel_delivered_qty_l": 520.1,
+            "fuel_consumption_qty_l": 372.5,
+            "fuel_consumption_cost_usd": 558.8,
+            "fuel_delivered_qty_l": 391.1,
             "total_sites": 17
           },
           "East Province": {
-            "fuel_consumption_qty_l": 188.4,
-            "fuel_consumption_cost_usd": 282.6,
-            "fuel_delivered_qty_l": 197.8,
+            "fuel_consumption_qty_l": 1948.3,
+            "fuel_consumption_cost_usd": 2922.4,
+            "fuel_delivered_qty_l": 2045.7,
             "total_sites": 18
           },
           "Central District": {
-            "fuel_consumption_qty_l": 152.1,
-            "fuel_consumption_cost_usd": 228.1,
-            "fuel_delivered_qty_l": 159.7,
-            "total_sites": 23
+            "fuel_consumption_qty_l": 1179.7,
+            "fuel_consumption_cost_usd": 1769.6,
+            "fuel_delivered_qty_l": 1238.7,
+            "total_sites": 26
           },
           "South Basin": {
-            "fuel_consumption_qty_l": 1071.6,
-            "fuel_consumption_cost_usd": 1607.4,
-            "fuel_delivered_qty_l": 1125.2,
-            "total_sites": 28
+            "fuel_consumption_qty_l": 335.8,
+            "fuel_consumption_cost_usd": 503.7,
+            "fuel_delivered_qty_l": 352.6,
+            "total_sites": 25
           },
           "West Highlands": {
-            "fuel_consumption_qty_l": 186.5,
-            "fuel_consumption_cost_usd": 279.8,
-            "fuel_delivered_qty_l": 195.8,
+            "fuel_consumption_qty_l": 126.0,
+            "fuel_consumption_cost_usd": 189.0,
+            "fuel_delivered_qty_l": 132.3,
             "total_sites": 14
           }
         },
         "2025-12": {
           "North Province": {
-            "fuel_consumption_qty_l": 535.2,
-            "fuel_consumption_cost_usd": 802.8,
-            "fuel_delivered_qty_l": 562.0,
+            "fuel_consumption_qty_l": 372.6,
+            "fuel_consumption_cost_usd": 558.9,
+            "fuel_delivered_qty_l": 391.2,
             "total_sites": 17
           },
           "East Province": {
-            "fuel_consumption_qty_l": 195.8,
-            "fuel_consumption_cost_usd": 293.7,
-            "fuel_delivered_qty_l": 205.6,
+            "fuel_consumption_qty_l": 1985.8,
+            "fuel_consumption_cost_usd": 2978.7,
+            "fuel_delivered_qty_l": 2085.1,
             "total_sites": 18
           },
           "Central District": {
-            "fuel_consumption_qty_l": 136.9,
-            "fuel_consumption_cost_usd": 205.4,
-            "fuel_delivered_qty_l": 143.7,
-            "total_sites": 23
+            "fuel_consumption_qty_l": 992.5,
+            "fuel_consumption_cost_usd": 1488.8,
+            "fuel_delivered_qty_l": 1042.1,
+            "total_sites": 26
           },
           "South Basin": {
-            "fuel_consumption_qty_l": 1024.4,
-            "fuel_consumption_cost_usd": 1536.6,
-            "fuel_delivered_qty_l": 1075.6,
-            "total_sites": 28
+            "fuel_consumption_qty_l": 342.3,
+            "fuel_consumption_cost_usd": 513.5,
+            "fuel_delivered_qty_l": 359.4,
+            "total_sites": 25
           },
           "West Highlands": {
-            "fuel_consumption_qty_l": 206.7,
-            "fuel_consumption_cost_usd": 310.0,
-            "fuel_delivered_qty_l": 217.0,
+            "fuel_consumption_qty_l": 130.8,
+            "fuel_consumption_cost_usd": 196.2,
+            "fuel_delivered_qty_l": 137.3,
             "total_sites": 14
           }
         }
       },
-      "regional_accounting_mismatch": [
-        {
-          "month": "2025-12",
-          "region": "North Province",
-          "accounting_qty_l": 535.2,
-          "calculated_qty_l": 449.6,
-          "deviation_pct": 16.0,
-          "sites_counted_in_visits": 17,
-          "sites_expected_by_accounting": 17,
-          "likely_coverage_gap": false
-        }
-      ]
+      "regional_accounting_mismatch": []
     },
     "historical_analytics": {
-      "SITE-0100": {
-        "2025-11": {
-          "alarms_count": 5,
-          "total_downtime_hours": 11.8
-        }
-      },
-      "SITE-0071": {
-        "2025-11": {
-          "alarms_count": 4,
-          "total_downtime_hours": 3.4
-        }
-      },
-      "SITE-0082": {
-        "2025-11": {
-          "alarms_count": 10,
-          "total_downtime_hours": 16.9
-        }
-      },
-      "SITE-0076": {
+      "SITE-0089": {
         "2025-11": {
           "alarms_count": 1,
-          "total_downtime_hours": 16.5
-        }
-      },
-      "SITE-0024": {
-        "2025-11": {
-          "alarms_count": 0,
-          "total_downtime_hours": 1.6
-        }
-      },
-      "SITE-0017": {
-        "2025-11": {
-          "alarms_count": 8,
-          "total_downtime_hours": 13.0
-        }
-      },
-      "SITE-0056": {
-        "2025-11": {
-          "alarms_count": 13,
-          "total_downtime_hours": 12.4
-        }
-      },
-      "SITE-0065": {
-        "2025-11": {
-          "alarms_count": 0,
-          "total_downtime_hours": 10.0
-        }
-      },
-      "SITE-0008": {
-        "2025-11": {
-          "alarms_count": 9,
-          "total_downtime_hours": 12.8
-        }
-      },
-      "SITE-0016": {
-        "2025-11": {
-          "alarms_count": 9,
-          "total_downtime_hours": 9.7
-        }
-      },
-      "SITE-0067": {
-        "2025-11": {
-          "alarms_count": 12,
-          "total_downtime_hours": 5.9
-        }
-      },
-      "SITE-0020": {
-        "2025-11": {
-          "alarms_count": 2,
-          "total_downtime_hours": 13.8
-        }
-      },
-      "SITE-0039": {
-        "2025-11": {
-          "alarms_count": 5,
-          "total_downtime_hours": 8.8
-        }
-      },
-      "SITE-0022": {
-        "2025-11": {
-          "alarms_count": 15,
-          "total_downtime_hours": 9.3
-        }
-      },
-      "SITE-0021": {
-        "2025-11": {
-          "alarms_count": 10,
           "total_downtime_hours": 12.1
         }
       },
-      "SITE-0042": {
+      "SITE-0057": {
         "2025-11": {
-          "alarms_count": 10,
-          "total_downtime_hours": 17.2
-        }
-      },
-      "SITE-0029": {
-        "2025-11": {
-          "alarms_count": 10,
-          "total_downtime_hours": 14.7
+          "alarms_count": 14,
+          "total_downtime_hours": 19.0
         }
       },
       "SITE-0045": {
         "2025-11": {
           "alarms_count": 11,
-          "total_downtime_hours": 19.5
+          "total_downtime_hours": 8.9
+        }
+      },
+      "SITE-0058": {
+        "2025-11": {
+          "alarms_count": 2,
+          "total_downtime_hours": 11.5
+        }
+      },
+      "SITE-0006": {
+        "2025-11": {
+          "alarms_count": 11,
+          "total_downtime_hours": 8.0
+        }
+      },
+      "SITE-0094": {
+        "2025-11": {
+          "alarms_count": 8,
+          "total_downtime_hours": 5.0
+        }
+      },
+      "SITE-0046": {
+        "2025-11": {
+          "alarms_count": 3,
+          "total_downtime_hours": 0.5
+        }
+      },
+      "SITE-0079": {
+        "2025-11": {
+          "alarms_count": 5,
+          "total_downtime_hours": 10.0
+        }
+      },
+      "SITE-0056": {
+        "2025-11": {
+          "alarms_count": 12,
+          "total_downtime_hours": 18.3
+        }
+      },
+      "SITE-0036": {
+        "2025-11": {
+          "alarms_count": 3,
+          "total_downtime_hours": 5.2
+        }
+      },
+      "SITE-0082": {
+        "2025-11": {
+          "alarms_count": 8,
+          "total_downtime_hours": 14.1
+        }
+      },
+      "SITE-0008": {
+        "2025-11": {
+          "alarms_count": 6,
+          "total_downtime_hours": 19.9
+        }
+      },
+      "SITE-0010": {
+        "2025-11": {
+          "alarms_count": 9,
+          "total_downtime_hours": 13.9
+        }
+      },
+      "SITE-0086": {
+        "2025-11": {
+          "alarms_count": 15,
+          "total_downtime_hours": 4.0
         }
       },
       "SITE-0090": {
         "2025-11": {
           "alarms_count": 4,
-          "total_downtime_hours": 15.2
+          "total_downtime_hours": 17.1
         }
       },
-      "SITE-0037": {
-        "2025-11": {
-          "alarms_count": 3,
-          "total_downtime_hours": 6.4
-        }
-      },
-      "SITE-0011": {
+      "SITE-0052": {
         "2025-11": {
           "alarms_count": 14,
-          "total_downtime_hours": 2.5
+          "total_downtime_hours": 3.5
         }
       },
-      "SITE-0033": {
+      "SITE-0047": {
         "2025-11": {
           "alarms_count": 14,
-          "total_downtime_hours": 5.0
+          "total_downtime_hours": 19.9
         }
       },
-      "SITE-0026": {
+      "SITE-0066": {
         "2025-11": {
-          "alarms_count": 3,
-          "total_downtime_hours": 1.0
+          "alarms_count": 10,
+          "total_downtime_hours": 13.4
+        }
+      },
+      "SITE-0021": {
+        "2025-11": {
+          "alarms_count": 2,
+          "total_downtime_hours": 11.0
+        }
+      },
+      "SITE-0004": {
+        "2025-11": {
+          "alarms_count": 9,
+          "total_downtime_hours": 17.8
+        }
+      },
+      "SITE-0019": {
+        "2025-11": {
+          "alarms_count": 5,
+          "total_downtime_hours": 14.2
+        }
+      },
+      "SITE-0078": {
+        "2025-11": {
+          "alarms_count": 5,
+          "total_downtime_hours": 15.9
         }
       },
       "SITE-0099": {
         "2025-11": {
+          "alarms_count": 7,
+          "total_downtime_hours": 2.4
+        }
+      },
+      "SITE-0005": {
+        "2025-11": {
+          "alarms_count": 6,
+          "total_downtime_hours": 15.8
+        }
+      },
+      "SITE-0017": {
+        "2025-11": {
+          "alarms_count": 7,
+          "total_downtime_hours": 15.8
+        }
+      },
+      "SITE-0009": {
+        "2025-11": {
+          "alarms_count": 0,
+          "total_downtime_hours": 7.2
+        }
+      },
+      "SITE-0031": {
+        "2025-11": {
+          "alarms_count": 11,
+          "total_downtime_hours": 9.3
+        }
+      },
+      "SITE-0084": {
+        "2025-11": {
+          "alarms_count": 4,
+          "total_downtime_hours": 12.2
+        }
+      },
+      "SITE-0073": {
+        "2025-11": {
+          "alarms_count": 2,
+          "total_downtime_hours": 1.3
+        }
+      },
+      "SITE-0050": {
+        "2025-11": {
           "alarms_count": 12,
-          "total_downtime_hours": 17.3
-        }
-      },
-      "SITE-0036": {
-        "2025-11": {
-          "alarms_count": 13,
-          "total_downtime_hours": 5.0
-        }
-      },
-      "SITE-0095": {
-        "2025-11": {
-          "alarms_count": 5,
-          "total_downtime_hours": 16.3
-        }
-      },
-      "SITE-0088": {
-        "2025-11": {
-          "alarms_count": 10,
-          "total_downtime_hours": 3.8
-        }
-      },
-      "SITE-0069": {
-        "2025-11": {
-          "alarms_count": 5,
-          "total_downtime_hours": 10.0
-        }
-      },
-      "SITE-0012": {
-        "2025-11": {
-          "alarms_count": 14,
-          "total_downtime_hours": 10.0
-        }
-      },
-      "SITE-0093": {
-        "2025-11": {
-          "alarms_count": 9,
-          "total_downtime_hours": 9.9
+          "total_downtime_hours": 20.0
         }
       }
     },
@@ -3982,17 +4074,17 @@
       "count_duplicate_ids": 0,
       "count_missing_cph_active": 0,
       "count_missing_cph_orphan": 0,
-      "count_cph_exceeds_rated": 2,
-      "count_missing_capacity": 8,
-      "count_missing_reading": 17,
+      "count_cph_exceeds_rated": 34,
+      "count_missing_capacity": 15,
+      "count_missing_reading": 15,
       "count_missing_coordinates": 0,
       "count_fuel_exceeds_capacity": 14,
       "count_actual_cph_efficiency_warning": 0,
       "count_dynamic_cph_efficiency_warning": 0,
       "count_glitches_found": 50,
-      "count_ghost_sites": 2,
+      "count_ghost_sites": 3,
       "count_regions_unmatched": 0,
-      "count_regional_mismatch": 1,
+      "count_regional_mismatch": 0,
       "count_sites_with_alarms": 30
     }
   }
