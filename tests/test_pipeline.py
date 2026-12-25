@@ -37,10 +37,10 @@ class PipelineTests(unittest.TestCase):
         summary = execute_registry_entry(
             self.schema, self.data, "get_global_summary_report", {}
         )
-        self.assertEqual(summary["count_missing_capacity"], 8)
-        self.assertEqual(summary["count_missing_reading"], 17)
-        self.assertEqual(summary["count_ghost_sites"], 2)
-        self.assertEqual(summary["count_regional_mismatch"], 1)
+        self.assertEqual(summary["count_missing_capacity"], 15)
+        self.assertEqual(summary["count_missing_reading"], 15)
+        self.assertEqual(summary["count_ghost_sites"], 3)
+        self.assertEqual(summary["count_regional_mismatch"], 0)
 
         self.assertEqual(
             execute_registry_entry(
@@ -49,7 +49,7 @@ class PipelineTests(unittest.TestCase):
                 "count_sites",
                 {"filters": {"solver_priority": "critical"}},
             ),
-            72,
+            65,
         )
         self.assertEqual(
             execute_registry_entry(
@@ -58,7 +58,7 @@ class PipelineTests(unittest.TestCase):
                 "count_sites",
                 {"filters": {"solver_priority": "planned"}},
             ),
-            1,
+            4,
         )
 
         ghosts = execute_registry_entry(
@@ -69,7 +69,7 @@ class PipelineTests(unittest.TestCase):
         )
         self.assertEqual(
             [site["site_id"] for site in ghosts],
-            ["SITE-0019", "SITE-0092"],
+            ["SITE-0059", "SITE-0085", "SITE-0094"],
         )
 
         mismatch = execute_registry_entry(
@@ -87,7 +87,7 @@ class PipelineTests(unittest.TestCase):
             {"match_field": "month", "match_value": "2025-11"},
         )
         self.assertEqual(
-            accounting["South Basin"]["fuel_consumption_qty_l"], 1071.6
+            accounting["South Basin"]["fuel_consumption_qty_l"], 335.8
         )
 
         top_capacity = execute_registry_entry(
@@ -103,7 +103,7 @@ class PipelineTests(unittest.TestCase):
         )
         self.assertEqual(
             [site["site_id"] for site in top_capacity],
-            ["SITE-0002", "SITE-0003", "SITE-0006", "SITE-0024", "SITE-0028"],
+            ["SITE-0009", "SITE-0014", "SITE-0015", "SITE-0019", "SITE-0024"],
         )
 
         top_cph = execute_registry_entry(
@@ -117,8 +117,27 @@ class PipelineTests(unittest.TestCase):
                 "top_n": 1,
             },
         )
-        self.assertEqual(top_cph[0]["site_id"], "SITE-0059")
-        self.assertEqual(top_cph[0]["historical_cph"], 5.97)
+        self.assertEqual(top_cph[0]["site_id"], "SITE-0011")
+        self.assertEqual(top_cph[0]["historical_cph"], 5.90)
+
+    def test_diagnostic_flags_match_measurements(self):
+        for site in self.data["telemetry"]:
+            with self.subTest(site=site["site_id"]):
+                flags = site["data_flags"]
+                capacity = site["total_capacity_liters"]
+                fuel = site["fuel_level_after_refuel"]
+                self.assertEqual("missing_reading" in flags, fuel is None)
+                self.assertEqual("missing_capacity" in flags, capacity == 0)
+                self.assertEqual(
+                    "fuel_exceeds_capacity" in flags,
+                    capacity > 0 and fuel is not None and fuel > capacity,
+                )
+                self.assertEqual(
+                    "cph_exceeds_rated" in flags,
+                    site["historical_cph"] > site["rated_cph_max"],
+                )
+                if not capacity or fuel is None:
+                    self.assertIsNone(site["service_parameters"]["fill_volume_l"])
 
     def test_data_firewall_exports_large_result(self):
         result = execute_registry_entry(
